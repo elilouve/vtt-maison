@@ -1,0 +1,18 @@
+{
+ "id": "cursed_flames_loop",
+ "title": "Cursed Flames Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: unnatural purple flames with sickly green-white tips, flickering on dark ground, for curses and necromancy.",
+ "sheets": {
+  "2048": "cursed_flames_loop_sheet_2048.png",
+  "1024": "cursed_flames_loop_sheet_1024.png",
+  "512": "cursed_flames_loop_sheet_512.png"
+ }
+}

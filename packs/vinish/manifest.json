@@ -1,0 +1,4160 @@
+{
+"id": "vinish",
+"name": "vinish.dev",
+"credit": "VFX by vinish.dev (https://vinish.dev/free-vfx), CC BY 4.0",
+"license": "CC BY 4.0",
+"url": "https://vinish.dev/free-vfx",
+"needsCopy": true,
+"items": [
+{
+"id": "blue_flame_loop",
+"name": "Blue flame",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/blue_flame_loop_sheet_2048.png",
+"meta": "fire-and-flames/blue_flame_loop.json",
+"size": 1.5,
+"light": {
+"color": "#5aa9ff",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.8
+},
+"temp": 900
+},
+{
+"id": "burning_ground_loop",
+"name": "Burning ground",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/burning_ground_loop_sheet_2048.png",
+"meta": "fire-and-flames/burning_ground_loop.json",
+"size": 3,
+"light": {
+"color": "#ff7b29",
+"dim": 7,
+"anim": "flamme",
+"intensity": 0.9
+},
+"temp": 400
+},
+{
+"id": "campfire_loop",
+"name": "Campfire",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/campfire_loop_sheet_2048.png",
+"meta": "fire-and-flames/campfire_loop.json",
+"size": 2,
+"light": {
+"color": "#ff7b29",
+"dim": 7,
+"anim": "flamme",
+"intensity": 0.9
+},
+"temp": 600
+},
+{
+"id": "candle_flame_loop",
+"name": "Candle flame",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/candle_flame_loop_sheet_2048.png",
+"meta": "fire-and-flames/candle_flame_loop.json",
+"size": 0.6,
+"light": {
+"color": "#ffb347",
+"dim": 1.5,
+"anim": "flamme",
+"intensity": 0.7
+},
+"temp": 80
+},
+{
+"id": "cartoon_fire_loop",
+"name": "Cartoon fire",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/cartoon_fire_loop_sheet_2048.png",
+"meta": "fire-and-flames/cartoon_fire_loop.json",
+"size": 2,
+"light": {
+"color": "#ff9a3c",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.8
+},
+"temp": 500
+},
+{
+"id": "fire_burst",
+"name": "Fire burst",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/fire_burst_sheet_2048.png",
+"meta": "fire-and-flames/fire_burst.json",
+"size": 2,
+"light": {
+"color": "#ff9a3c",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.8
+},
+"temp": 500
+},
+{
+"id": "fire_loop",
+"name": "Fire",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/fire_loop_sheet_2048.png",
+"meta": "fire-and-flames/fire_loop.json",
+"size": 2,
+"light": {
+"color": "#ff9a3c",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.8
+},
+"temp": 500
+},
+{
+"id": "fire_splash",
+"name": "Fire splash",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/fire_splash_sheet_2048.png",
+"meta": "fire-and-flames/fire_splash.json",
+"size": 2,
+"light": {
+"color": "#ff9a3c",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.8
+},
+"temp": 500
+},
+{
+"id": "fire_tornado_loop",
+"name": "Fire tornado",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/fire_tornado_loop_sheet_2048.png",
+"meta": "fire-and-flames/fire_tornado_loop.json",
+"size": 3,
+"light": {
+"color": "#ff6a1a",
+"dim": 10,
+"anim": "flamme",
+"intensity": 0.95
+},
+"temp": 800
+},
+{
+"id": "fire_wall_loop",
+"name": "Fire wall",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/fire_wall_loop_sheet_2048.png",
+"meta": "fire-and-flames/fire_wall_loop.json",
+"size": 4,
+"light": {
+"color": "#ff6a1a",
+"dim": 10,
+"anim": "flamme",
+"intensity": 0.95
+},
+"temp": 700
+},
+{
+"id": "flamethrower_stream_loop",
+"name": "Flamethrower stream",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/flamethrower_stream_loop_sheet_2048.png",
+"meta": "fire-and-flames/flamethrower_stream_loop.json",
+"size": 3,
+"light": {
+"color": "#ff7b29",
+"dim": 7,
+"anim": "flamme",
+"intensity": 0.9
+},
+"temp": 800
+},
+{
+"id": "green_fire_loop",
+"name": "Green fire",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/green_fire_loop_sheet_2048.png",
+"meta": "fire-and-flames/green_fire_loop.json",
+"size": 1.5,
+"light": {
+"color": "#66ff7a",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.8
+},
+"temp": 500
+},
+{
+"id": "torch_flame_loop",
+"name": "Torch flame",
+"cat": "🔥 Feu et flammes",
+"file": "fire-and-flames/torch_flame_loop_sheet_2048.png",
+"meta": "fire-and-flames/torch_flame_loop.json",
+"size": 1,
+"light": {
+"color": "#ff9a3c",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.8
+},
+"temp": 300
+},
+{
+"id": "cooling_lava_rock",
+"name": "Cooling lava rock",
+"cat": "🌋 Lave et magma",
+"file": "lava-and-magma/cooling_lava_rock_sheet_2048.png",
+"meta": "lava-and-magma/cooling_lava_rock.json",
+"size": 2,
+"light": {
+"color": "#ff8a2a",
+"dim": 2,
+"anim": "flamme",
+"intensity": 0.6
+},
+"temp": 250
+},
+{
+"id": "lava_bubbles_loop",
+"name": "Lava bubbles",
+"cat": "🌋 Lave et magma",
+"file": "lava-and-magma/lava_bubbles_loop_sheet_2048.png",
+"meta": "lava-and-magma/lava_bubbles_loop.json",
+"size": 2,
+"light": {
+"color": "#ff4a10",
+"dim": 6,
+"anim": "pulse",
+"intensity": 0.85
+},
+"temp": 1100
+},
+{
+"id": "lava_eruption",
+"name": "Lava eruption",
+"cat": "🌋 Lave et magma",
+"file": "lava-and-magma/lava_eruption_sheet_2048.png",
+"meta": "lava-and-magma/lava_eruption.json",
+"size": 2,
+"light": {
+"color": "#ff4a10",
+"dim": 6,
+"anim": "pulse",
+"intensity": 0.85
+},
+"temp": 1100
+},
+{
+"id": "lava_fall_loop",
+"name": "Lava fall",
+"cat": "🌋 Lave et magma",
+"file": "lava-and-magma/lava_fall_loop_sheet_2048.png",
+"meta": "lava-and-magma/lava_fall_loop.json",
+"size": 2,
+"light": {
+"color": "#ff4a10",
+"dim": 6,
+"anim": "pulse",
+"intensity": 0.85
+},
+"temp": 1100
+},
+{
+"id": "lava_flow_loop",
+"name": "Lava flow",
+"cat": "🌋 Lave et magma",
+"file": "lava-and-magma/lava_flow_loop_sheet_2048.png",
+"meta": "lava-and-magma/lava_flow_loop.json",
+"size": 2,
+"light": {
+"color": "#ff4a10",
+"dim": 6,
+"anim": "pulse",
+"intensity": 0.85
+},
+"temp": 1100
+},
+{
+"id": "lava_fountain_loop",
+"name": "Lava fountain",
+"cat": "🌋 Lave et magma",
+"file": "lava-and-magma/lava_fountain_loop_sheet_2048.png",
+"meta": "lava-and-magma/lava_fountain_loop.json",
+"size": 2,
+"light": {
+"color": "#ff4a10",
+"dim": 6,
+"anim": "pulse",
+"intensity": 0.85
+},
+"temp": 1100
+},
+{
+"id": "lava_splash",
+"name": "Lava splash",
+"cat": "🌋 Lave et magma",
+"file": "lava-and-magma/lava_splash_sheet_2048.png",
+"meta": "lava-and-magma/lava_splash.json",
+"size": 2,
+"light": {
+"color": "#ff4a10",
+"dim": 6,
+"anim": "pulse",
+"intensity": 0.85
+},
+"temp": 1100
+},
+{
+"id": "magma_cracks_loop",
+"name": "Magma cracks",
+"cat": "🌋 Lave et magma",
+"file": "lava-and-magma/magma_cracks_loop_sheet_2048.png",
+"meta": "lava-and-magma/magma_cracks_loop.json",
+"size": 2,
+"light": {
+"color": "#ff4a10",
+"dim": 6,
+"anim": "pulse",
+"intensity": 0.85
+},
+"temp": 1100
+},
+{
+"id": "electric_short_sparks",
+"name": "Electric short sparks",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/electric_short_sparks_sheet_2048.png",
+"meta": "sparks-and-embers/electric_short_sparks.json",
+"size": 1.5,
+"light": {
+"color": "#b0e8ff",
+"dim": 5,
+"anim": "vacillement",
+"intensity": 0.85
+},
+"temp": 80
+},
+{
+"id": "ember_drift_loop",
+"name": "Ember drift",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/ember_drift_loop_sheet_2048.png",
+"meta": "sparks-and-embers/ember_drift_loop.json",
+"size": 3,
+"light": {
+"color": "#ff8a2a",
+"dim": 2,
+"anim": "flamme",
+"intensity": 0.6
+},
+"temp": 200
+},
+{
+"id": "firework_burst",
+"name": "Firework burst",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/firework_burst_sheet_2048.png",
+"meta": "sparks-and-embers/firework_burst.json",
+"size": 5,
+"light": {
+"color": "#ffd27f",
+"dim": 5,
+"anim": "clignote",
+"intensity": 0.8
+},
+"temp": 150
+},
+{
+"id": "fuse_spark_loop",
+"name": "Fuse spark",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/fuse_spark_loop_sheet_2048.png",
+"meta": "sparks-and-embers/fuse_spark_loop.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400
+},
+{
+"id": "grinder_sparks_loop",
+"name": "Grinder sparks",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/grinder_sparks_loop_sheet_2048.png",
+"meta": "sparks-and-embers/grinder_sparks_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 1200
+},
+{
+"id": "metal_hit_sparks",
+"name": "Metal hit sparks",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/metal_hit_sparks_sheet_2048.png",
+"meta": "sparks-and-embers/metal_hit_sparks.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400
+},
+{
+"id": "molten_drips_loop",
+"name": "Molten drips",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/molten_drips_loop_sheet_2048.png",
+"meta": "sparks-and-embers/molten_drips_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ff8a2a",
+"dim": 2,
+"anim": "flamme",
+"intensity": 0.6
+},
+"temp": 900
+},
+{
+"id": "pinwheel_sparks_loop",
+"name": "Pinwheel sparks",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/pinwheel_sparks_loop_sheet_2048.png",
+"meta": "sparks-and-embers/pinwheel_sparks_loop.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400
+},
+{
+"id": "spark_burst",
+"name": "Spark burst",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/spark_burst_sheet_2048.png",
+"meta": "sparks-and-embers/spark_burst.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400
+},
+{
+"id": "spark_fountain_loop",
+"name": "Spark fountain",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/spark_fountain_loop_sheet_2048.png",
+"meta": "sparks-and-embers/spark_fountain_loop.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400
+},
+{
+"id": "spark_rain_loop",
+"name": "Spark rain",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/spark_rain_loop_sheet_2048.png",
+"meta": "sparks-and-embers/spark_rain_loop.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400
+},
+{
+"id": "welding_sparks_loop",
+"name": "Welding sparks",
+"cat": "✴ Étincelles et braises",
+"file": "sparks-and-embers/welding_sparks_loop_sheet_2048.png",
+"meta": "sparks-and-embers/welding_sparks_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 1200
+},
+{
+"id": "emp_pulse",
+"name": "Emp pulse",
+"cat": "💥 Explosions",
+"file": "explosions/emp_pulse_sheet_2048.png",
+"meta": "explosions/emp_pulse.json",
+"size": 5,
+"light": {
+"color": "#b0e8ff",
+"dim": 5,
+"anim": "vacillement",
+"intensity": 0.85
+}
+},
+{
+"id": "explosion",
+"name": "Explosion",
+"cat": "💥 Explosions",
+"file": "explosions/explosion_sheet_2048.png",
+"meta": "explosions/explosion.json",
+"size": 4,
+"light": {
+"color": "#ffb050",
+"dim": 10,
+"anim": "clignote",
+"intensity": 1
+},
+"temp": 500
+},
+{
+"id": "explosion_aerial",
+"name": "Explosion aerial",
+"cat": "💥 Explosions",
+"file": "explosions/explosion_aerial_sheet_2048.png",
+"meta": "explosions/explosion_aerial.json",
+"size": 4,
+"light": {
+"color": "#ffb050",
+"dim": 10,
+"anim": "clignote",
+"intensity": 1
+},
+"temp": 500
+},
+{
+"id": "explosion_big",
+"name": "Explosion big",
+"cat": "💥 Explosions",
+"file": "explosions/explosion_big_sheet_2048.png",
+"meta": "explosions/explosion_big.json",
+"size": 4,
+"light": {
+"color": "#ffb050",
+"dim": 10,
+"anim": "clignote",
+"intensity": 1
+},
+"temp": 500
+},
+{
+"id": "explosion_cartoon",
+"name": "Explosion cartoon",
+"cat": "💥 Explosions",
+"file": "explosions/explosion_cartoon_sheet_2048.png",
+"meta": "explosions/explosion_cartoon.json",
+"size": 2,
+"light": {
+"color": "#ffb050",
+"dim": 5,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 300
+},
+{
+"id": "explosion_dark_smoke",
+"name": "Explosion dark smoke",
+"cat": "💥 Explosions",
+"file": "explosions/explosion_dark_smoke_sheet_2048.png",
+"meta": "explosions/explosion_dark_smoke.json",
+"size": 4,
+"light": {
+"color": "#ffb050",
+"dim": 5,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 150
+},
+{
+"id": "explosion_ground",
+"name": "Explosion ground",
+"cat": "💥 Explosions",
+"file": "explosions/explosion_ground_sheet_2048.png",
+"meta": "explosions/explosion_ground.json",
+"size": 4,
+"light": {
+"color": "#ffb050",
+"dim": 10,
+"anim": "clignote",
+"intensity": 1
+},
+"temp": 500
+},
+{
+"id": "explosion_plasma",
+"name": "Explosion plasma",
+"cat": "💥 Explosions",
+"file": "explosions/explosion_plasma_sheet_2048.png",
+"meta": "explosions/explosion_plasma.json",
+"size": 4,
+"light": {
+"color": "#7ad8ff",
+"dim": 8,
+"anim": "clignote",
+"intensity": 0.95
+},
+"temp": 600
+},
+{
+"id": "explosion_small",
+"name": "Explosion small",
+"cat": "💥 Explosions",
+"file": "explosions/explosion_small_sheet_2048.png",
+"meta": "explosions/explosion_small.json",
+"size": 2,
+"light": {
+"color": "#ffb050",
+"dim": 5,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 300
+},
+{
+"id": "frag_grenade_blast",
+"name": "Frag grenade blast",
+"cat": "💥 Explosions",
+"file": "explosions/frag_grenade_blast_sheet_2048.png",
+"meta": "explosions/frag_grenade_blast.json",
+"size": 4,
+"light": {
+"color": "#ffb050",
+"dim": 10,
+"anim": "clignote",
+"intensity": 1
+},
+"temp": 500
+},
+{
+"id": "fuel_barrel_explosion",
+"name": "Fuel barrel explosion",
+"cat": "💥 Explosions",
+"file": "explosions/fuel_barrel_explosion_sheet_2048.png",
+"meta": "explosions/fuel_barrel_explosion.json",
+"size": 4,
+"light": {
+"color": "#ffb050",
+"dim": 10,
+"anim": "clignote",
+"intensity": 1
+},
+"temp": 500
+},
+{
+"id": "mushroom_cloud",
+"name": "Mushroom cloud",
+"cat": "💥 Explosions",
+"file": "explosions/mushroom_cloud_sheet_2048.png",
+"meta": "explosions/mushroom_cloud.json",
+"size": 8,
+"light": {
+"color": "#ffb050",
+"dim": 10,
+"anim": "clignote",
+"intensity": 1
+},
+"temp": 300
+},
+{
+"id": "underwater_explosion",
+"name": "Underwater explosion",
+"cat": "💥 Explosions",
+"file": "explosions/underwater_explosion_sheet_2048.png",
+"meta": "explosions/underwater_explosion.json",
+"size": 4,
+"temp": 40
+},
+{
+"id": "chain_lightning",
+"name": "Chain lightning",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/chain_lightning_sheet_2048.png",
+"meta": "lightning-and-electricity/chain_lightning.json",
+"size": 4,
+"light": {
+"color": "#dff4ff",
+"dim": 12,
+"anim": "vacillement",
+"intensity": 1
+},
+"temp": 200
+},
+{
+"id": "electric_arc_loop",
+"name": "Electric arc",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/electric_arc_loop_sheet_2048.png",
+"meta": "lightning-and-electricity/electric_arc_loop.json",
+"size": 2,
+"light": {
+"color": "#b0e8ff",
+"dim": 5,
+"anim": "vacillement",
+"intensity": 0.85
+},
+"temp": 60
+},
+{
+"id": "electric_ground_ring_loop",
+"name": "Electric ground ring",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/electric_ground_ring_loop_sheet_2048.png",
+"meta": "lightning-and-electricity/electric_ground_ring_loop.json",
+"size": 2,
+"light": {
+"color": "#b0e8ff",
+"dim": 5,
+"anim": "vacillement",
+"intensity": 0.85
+},
+"temp": 60
+},
+{
+"id": "lightning_bolt",
+"name": "Lightning bolt",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/lightning_bolt_sheet_2048.png",
+"meta": "lightning-and-electricity/lightning_bolt.json",
+"size": 4,
+"light": {
+"color": "#dff4ff",
+"dim": 12,
+"anim": "vacillement",
+"intensity": 1
+},
+"temp": 200
+},
+{
+"id": "overload_aura_loop",
+"name": "Overload aura",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/overload_aura_loop_sheet_2048.png",
+"meta": "lightning-and-electricity/overload_aura_loop.json",
+"size": 2,
+"light": {
+"color": "#b0e8ff",
+"dim": 5,
+"anim": "vacillement",
+"intensity": 0.85
+},
+"temp": 60
+},
+{
+"id": "shock_zap_hit",
+"name": "Shock zap hit",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/shock_zap_hit_sheet_2048.png",
+"meta": "lightning-and-electricity/shock_zap_hit.json",
+"size": 2,
+"light": {
+"color": "#b0e8ff",
+"dim": 5,
+"anim": "vacillement",
+"intensity": 0.85
+},
+"temp": 60
+},
+{
+"id": "sky_strike_impact",
+"name": "Sky strike impact",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/sky_strike_impact_sheet_2048.png",
+"meta": "lightning-and-electricity/sky_strike_impact.json",
+"size": 4,
+"light": {
+"color": "#dff4ff",
+"dim": 12,
+"anim": "vacillement",
+"intensity": 1
+},
+"temp": 200
+},
+{
+"id": "sparking_wire_loop",
+"name": "Sparking wire",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/sparking_wire_loop_sheet_2048.png",
+"meta": "lightning-and-electricity/sparking_wire_loop.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400
+},
+{
+"id": "static_crackle_loop",
+"name": "Static crackle",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/static_crackle_loop_sheet_2048.png",
+"meta": "lightning-and-electricity/static_crackle_loop.json",
+"size": 2,
+"light": {
+"color": "#b0e8ff",
+"dim": 5,
+"anim": "vacillement",
+"intensity": 0.85
+},
+"temp": 60
+},
+{
+"id": "storm_cloud_flash_loop",
+"name": "Storm cloud flash",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/storm_cloud_flash_loop_sheet_2048.png",
+"meta": "lightning-and-electricity/storm_cloud_flash_loop.json",
+"size": 6,
+"light": {
+"color": "#dff4ff",
+"dim": 14,
+"anim": "vacillement",
+"intensity": 0.9
+}
+},
+{
+"id": "tesla_orb_loop",
+"name": "Tesla orb",
+"cat": "⚡ Foudre et électricité",
+"file": "lightning-and-electricity/tesla_orb_loop_sheet_2048.png",
+"meta": "lightning-and-electricity/tesla_orb_loop.json",
+"size": 2,
+"light": {
+"color": "#b0e8ff",
+"dim": 5,
+"anim": "vacillement",
+"intensity": 0.85
+},
+"temp": 60
+},
+{
+"id": "arcane_blast",
+"name": "Arcane blast",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/arcane_blast_sheet_2048.png",
+"meta": "magic-and-spells/arcane_blast.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "buff_aura_loop",
+"name": "Buff aura",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/buff_aura_loop_sheet_2048.png",
+"meta": "magic-and-spells/buff_aura_loop.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "curse_aura_loop",
+"name": "Curse aura",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/curse_aura_loop_sheet_2048.png",
+"meta": "magic-and-spells/curse_aura_loop.json",
+"size": 2,
+"light": {
+"color": "#7a3cff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "dark_magic_loop",
+"name": "Dark magic",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/dark_magic_loop_sheet_2048.png",
+"meta": "magic-and-spells/dark_magic_loop.json",
+"size": 2,
+"light": {
+"color": "#7a3cff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "heal_aura_loop",
+"name": "Heal aura",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/heal_aura_loop_sheet_2048.png",
+"meta": "magic-and-spells/heal_aura_loop.json",
+"size": 2,
+"light": {
+"color": "#8dffb0",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.7
+}
+},
+{
+"id": "holy_light_burst",
+"name": "Holy light burst",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/holy_light_burst_sheet_2048.png",
+"meta": "magic-and-spells/holy_light_burst.json",
+"size": 2,
+"light": {
+"color": "#fff1b0",
+"dim": 6,
+"anim": "pulse",
+"intensity": 0.85
+}
+},
+{
+"id": "level_up_pillar",
+"name": "Level up pillar",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/level_up_pillar_sheet_2048.png",
+"meta": "magic-and-spells/level_up_pillar.json",
+"size": 2,
+"light": {
+"color": "#fff1b0",
+"dim": 6,
+"anim": "pulse",
+"intensity": 0.85
+}
+},
+{
+"id": "magic_sparkle_burst",
+"name": "Magic sparkle burst",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/magic_sparkle_burst_sheet_2048.png",
+"meta": "magic-and-spells/magic_sparkle_burst.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400
+},
+{
+"id": "magic_swirl",
+"name": "Magic swirl",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/magic_swirl_sheet_2048.png",
+"meta": "magic-and-spells/magic_swirl.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "nature_leaves_swirl_loop",
+"name": "Nature leaves swirl",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/nature_leaves_swirl_loop_sheet_2048.png",
+"meta": "magic-and-spells/nature_leaves_swirl_loop.json",
+"size": 2,
+"light": {
+"color": "#a8ff7a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.5
+}
+},
+{
+"id": "rune_glyph_burst",
+"name": "Rune glyph burst",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/rune_glyph_burst_sheet_2048.png",
+"meta": "magic-and-spells/rune_glyph_burst.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "spell_circle_loop",
+"name": "Spell circle",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/spell_circle_loop_sheet_2048.png",
+"meta": "magic-and-spells/spell_circle_loop.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "time_stop_ring",
+"name": "Time stop ring",
+"cat": "✨ Magie et sorts",
+"file": "magic-and-spells/time_stop_ring_sheet_2048.png",
+"meta": "magic-and-spells/time_stop_ring.json",
+"size": 4,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "abyss_pool_loop",
+"name": "Abyss pool",
+"cat": "🌑 Ténèbres et ombre",
+"file": "dark-and-shadow/abyss_pool_loop_sheet_2048.png",
+"meta": "dark-and-shadow/abyss_pool_loop.json",
+"size": 2.5,
+"light": {
+"color": "#7a3cff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+},
+"temp": -5
+},
+{
+"id": "cursed_flames_loop",
+"name": "Cursed flames",
+"cat": "🌑 Ténèbres et ombre",
+"file": "dark-and-shadow/cursed_flames_loop_sheet_2048.png",
+"meta": "dark-and-shadow/cursed_flames_loop.json",
+"size": 2,
+"light": {
+"color": "#9b5cff",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.75
+},
+"temp": 60
+},
+{
+"id": "dark_nova",
+"name": "Dark nova",
+"cat": "🌑 Ténèbres et ombre",
+"file": "dark-and-shadow/dark_nova_sheet_2048.png",
+"meta": "dark-and-shadow/dark_nova.json",
+"size": 2.5,
+"light": {
+"color": "#7a3cff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+},
+"temp": -5
+},
+{
+"id": "life_drain_beam_loop",
+"name": "Life drain beam",
+"cat": "🌑 Ténèbres et ombre",
+"file": "dark-and-shadow/life_drain_beam_loop_sheet_2048.png",
+"meta": "dark-and-shadow/life_drain_beam_loop.json",
+"size": 2.5,
+"light": {
+"color": "#7a3cff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+},
+"temp": -5
+},
+{
+"id": "shadow_step",
+"name": "Shadow step",
+"cat": "🌑 Ténèbres et ombre",
+"file": "dark-and-shadow/shadow_step_sheet_2048.png",
+"meta": "dark-and-shadow/shadow_step.json",
+"size": 2.5,
+"light": {
+"color": "#7a3cff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+},
+"temp": -5
+},
+{
+"id": "shadow_tendrils_loop",
+"name": "Shadow tendrils",
+"cat": "🌑 Ténèbres et ombre",
+"file": "dark-and-shadow/shadow_tendrils_loop_sheet_2048.png",
+"meta": "dark-and-shadow/shadow_tendrils_loop.json",
+"size": 2.5,
+"light": {
+"color": "#7a3cff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+},
+"temp": -5
+},
+{
+"id": "void_crack_burst",
+"name": "Void crack burst",
+"cat": "🌑 Ténèbres et ombre",
+"file": "dark-and-shadow/void_crack_burst_sheet_2048.png",
+"meta": "dark-and-shadow/void_crack_burst.json",
+"size": 2.5,
+"light": {
+"color": "#7a3cff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+},
+"temp": -5
+},
+{
+"id": "wraith_smoke_loop",
+"name": "Wraith smoke",
+"cat": "🌑 Ténèbres et ombre",
+"file": "dark-and-shadow/wraith_smoke_loop_sheet_2048.png",
+"meta": "dark-and-shadow/wraith_smoke_loop.json",
+"size": 2.5,
+"light": {
+"color": "#7a3cff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+},
+"temp": -5
+},
+{
+"id": "cold_mist_loop",
+"name": "Cold mist",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/cold_mist_loop_sheet_2048.png",
+"meta": "ice-and-frost/cold_mist_loop.json",
+"size": 2,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "freeze_nova",
+"name": "Freeze nova",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/freeze_nova_sheet_2048.png",
+"meta": "ice-and-frost/freeze_nova.json",
+"size": 3,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -30
+},
+{
+"id": "frost_aura_loop",
+"name": "Frost aura",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/frost_aura_loop_sheet_2048.png",
+"meta": "ice-and-frost/frost_aura_loop.json",
+"size": 2,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "frost_breath_loop",
+"name": "Frost breath",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/frost_breath_loop_sheet_2048.png",
+"meta": "ice-and-frost/frost_breath_loop.json",
+"size": 3,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -30
+},
+{
+"id": "frost_ground_loop",
+"name": "Frost ground",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/frost_ground_loop_sheet_2048.png",
+"meta": "ice-and-frost/frost_ground_loop.json",
+"size": 2,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "frost_spread",
+"name": "Frost spread",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/frost_spread_sheet_2048.png",
+"meta": "ice-and-frost/frost_spread.json",
+"size": 2,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "frozen_block_encase",
+"name": "Frozen block encase",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/frozen_block_encase_sheet_2048.png",
+"meta": "ice-and-frost/frozen_block_encase.json",
+"size": 2,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "ice_shatter",
+"name": "Ice shatter",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/ice_shatter_sheet_2048.png",
+"meta": "ice-and-frost/ice_shatter.json",
+"size": 2,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "ice_spikes_eruption",
+"name": "Ice spikes eruption",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/ice_spikes_eruption_sheet_2048.png",
+"meta": "ice-and-frost/ice_spikes_eruption.json",
+"size": 3,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -30
+},
+{
+"id": "icicle_drop",
+"name": "Icicle drop",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/icicle_drop_sheet_2048.png",
+"meta": "ice-and-frost/icicle_drop.json",
+"size": 2,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "snowflake_burst",
+"name": "Snowflake burst",
+"cat": "❄ Glace et givre",
+"file": "ice-and-frost/snowflake_burst_sheet_2048.png",
+"meta": "ice-and-frost/snowflake_burst.json",
+"size": 2,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "acid_glob_loop",
+"name": "Acid glob",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/acid_glob_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/acid_glob_loop.json",
+"size": 2.5,
+"light": {
+"color": "#9cff3a",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "dark_orb_loop",
+"name": "Dark orb",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/dark_orb_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/dark_orb_loop.json",
+"size": 2.5,
+"light": {
+"color": "#7a3cff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+},
+"temp": -5
+},
+{
+"id": "energy_disc_loop",
+"name": "Energy disc",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/energy_disc_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/energy_disc_loop.json",
+"size": 1,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "energy_orb_loop",
+"name": "Energy orb",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/energy_orb_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/energy_orb_loop.json",
+"size": 1,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "fireball_projectile_loop",
+"name": "Fireball projectile",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/fireball_projectile_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/fireball_projectile_loop.json",
+"size": 1,
+"light": {
+"color": "#ff9a3c",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.8
+},
+"temp": 700
+},
+{
+"id": "homing_orb_loop",
+"name": "Homing orb",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/homing_orb_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/homing_orb_loop.json",
+"size": 1,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "ice_shard_projectile_loop",
+"name": "Ice shard projectile",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/ice_shard_projectile_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/ice_shard_projectile_loop.json",
+"size": 1.5,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "light_arrow_loop",
+"name": "Light arrow",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/light_arrow_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/light_arrow_loop.json",
+"size": 1,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "magic_missile_loop",
+"name": "Magic missile",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/magic_missile_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/magic_missile_loop.json",
+"size": 1,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "plasma_bolt_loop",
+"name": "Plasma bolt",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/plasma_bolt_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/plasma_bolt_loop.json",
+"size": 2,
+"light": {
+"color": "#7ad8ff",
+"dim": 8,
+"anim": "clignote",
+"intensity": 0.95
+},
+"temp": 300
+},
+{
+"id": "rocket_exhaust_trail_loop",
+"name": "Rocket exhaust trail",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/rocket_exhaust_trail_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/rocket_exhaust_trail_loop.json",
+"size": 2,
+"light": {
+"color": "#ff9a3c",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.8
+},
+"temp": 600
+},
+{
+"id": "sonic_wave_loop",
+"name": "Sonic wave",
+"cat": "🔮 Orbes et projectiles",
+"file": "energy-orbs-and-projectiles/sonic_wave_loop_sheet_2048.png",
+"meta": "energy-orbs-and-projectiles/sonic_wave_loop.json",
+"size": 1,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "beam_segment_loop",
+"name": "Beam segment",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/beam_segment_loop_sheet_2048.png",
+"meta": "beams-and-lasers/beam_segment_loop.json",
+"size": 4,
+"light": {
+"color": "#4fc3f7",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "bullet_tracers_loop",
+"name": "Bullet tracers",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/bullet_tracers_loop_sheet_2048.png",
+"meta": "beams-and-lasers/bullet_tracers_loop.json",
+"size": 4,
+"light": {
+"color": "#ffd27f",
+"dim": 4,
+"anim": "clignote",
+"intensity": 0.9
+}
+},
+{
+"id": "charge_beam_blast",
+"name": "Charge beam blast",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/charge_beam_blast_sheet_2048.png",
+"meta": "beams-and-lasers/charge_beam_blast.json",
+"size": 4,
+"light": {
+"color": "#4fc3f7",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "heal_beam_loop",
+"name": "Heal beam",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/heal_beam_loop_sheet_2048.png",
+"meta": "beams-and-lasers/heal_beam_loop.json",
+"size": 2,
+"light": {
+"color": "#8dffb0",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.7
+}
+},
+{
+"id": "laser_beam_loop",
+"name": "Laser beam",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/laser_beam_loop_sheet_2048.png",
+"meta": "beams-and-lasers/laser_beam_loop.json",
+"size": 4,
+"light": {
+"color": "#ff3040",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "laser_grid_loop",
+"name": "Laser grid",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/laser_grid_loop_sheet_2048.png",
+"meta": "beams-and-lasers/laser_grid_loop.json",
+"size": 4,
+"light": {
+"color": "#ff3040",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "laser_sweep",
+"name": "Laser sweep",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/laser_sweep_sheet_2048.png",
+"meta": "beams-and-lasers/laser_sweep.json",
+"size": 4,
+"light": {
+"color": "#ff3040",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "lightning_beam_loop",
+"name": "Lightning beam",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/lightning_beam_loop_sheet_2048.png",
+"meta": "beams-and-lasers/lightning_beam_loop.json",
+"size": 4,
+"light": {
+"color": "#dff4ff",
+"dim": 12,
+"anim": "vacillement",
+"intensity": 1
+},
+"temp": 150
+},
+{
+"id": "plasma_beam_loop",
+"name": "Plasma beam",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/plasma_beam_loop_sheet_2048.png",
+"meta": "beams-and-lasers/plasma_beam_loop.json",
+"size": 2,
+"light": {
+"color": "#7ad8ff",
+"dim": 8,
+"anim": "clignote",
+"intensity": 0.95
+},
+"temp": 300
+},
+{
+"id": "scanner_sweep_loop",
+"name": "Scanner sweep",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/scanner_sweep_loop_sheet_2048.png",
+"meta": "beams-and-lasers/scanner_sweep_loop.json",
+"size": 4,
+"light": {
+"color": "#ff3040",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "sniper_trail",
+"name": "Sniper trail",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/sniper_trail_sheet_2048.png",
+"meta": "beams-and-lasers/sniper_trail.json",
+"size": 4,
+"light": {
+"color": "#ff3040",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "tractor_beam_loop",
+"name": "Tractor beam",
+"cat": "📡 Rayons et lasers",
+"file": "beams-and-lasers/tractor_beam_loop_sheet_2048.png",
+"meta": "beams-and-lasers/tractor_beam_loop.json",
+"size": 4,
+"light": {
+"color": "#4fc3f7",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "bubble_pop",
+"name": "Bubble pop",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/bubble_pop_sheet_2048.png",
+"meta": "shields-and-force-fields/bubble_pop.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "bubble_shield_loop",
+"name": "Bubble shield",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/bubble_shield_loop_sheet_2048.png",
+"meta": "shields-and-force-fields/bubble_shield_loop.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "cracked_shield_loop",
+"name": "Cracked shield",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/cracked_shield_loop_sheet_2048.png",
+"meta": "shields-and-force-fields/cracked_shield_loop.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "deflector_shield_side_loop",
+"name": "Deflector shield side",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/deflector_shield_side_loop_sheet_2048.png",
+"meta": "shields-and-force-fields/deflector_shield_side_loop.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "energy_barrier_loop",
+"name": "Energy barrier",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/energy_barrier_loop_sheet_2048.png",
+"meta": "shields-and-force-fields/energy_barrier_loop.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "force_field_dome_loop",
+"name": "Force field dome",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/force_field_dome_loop_sheet_2048.png",
+"meta": "shields-and-force-fields/force_field_dome_loop.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "parry_flash",
+"name": "Parry flash",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/parry_flash_sheet_2048.png",
+"meta": "shields-and-force-fields/parry_flash.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "rune_ward_loop",
+"name": "Rune ward",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/rune_ward_loop_sheet_2048.png",
+"meta": "shields-and-force-fields/rune_ward_loop.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "shield_break",
+"name": "Shield break",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/shield_break_sheet_2048.png",
+"meta": "shields-and-force-fields/shield_break.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "shield_hit_ripple",
+"name": "Shield hit ripple",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/shield_hit_ripple_sheet_2048.png",
+"meta": "shields-and-force-fields/shield_hit_ripple.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "shield_up",
+"name": "Shield up",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/shield_up_sheet_2048.png",
+"meta": "shields-and-force-fields/shield_up.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "spinning_ring_shield_loop",
+"name": "Spinning ring shield",
+"cat": "🛡 Boucliers et champs de force",
+"file": "shields-and-force-fields/spinning_ring_shield_loop_sheet_2048.png",
+"meta": "shields-and-force-fields/spinning_ring_shield_loop.json",
+"size": 2.5,
+"light": {
+"color": "#6ec8ff",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "arch_door_portal_loop",
+"name": "Arch door portal",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/arch_door_portal_loop_sheet_2048.png",
+"meta": "portals-and-vortex/arch_door_portal_loop.json",
+"size": 2,
+"light": {
+"color": "#c07aff",
+"dim": 5,
+"anim": "pulse",
+"intensity": 0.85
+}
+},
+{
+"id": "black_hole_loop",
+"name": "Black hole",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/black_hole_loop_sheet_2048.png",
+"meta": "portals-and-vortex/black_hole_loop.json",
+"size": 4,
+"temp": -20
+},
+{
+"id": "portal_close",
+"name": "Portal close",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/portal_close_sheet_2048.png",
+"meta": "portals-and-vortex/portal_close.json",
+"size": 2,
+"light": {
+"color": "#c07aff",
+"dim": 5,
+"anim": "pulse",
+"intensity": 0.85
+}
+},
+{
+"id": "portal_loop",
+"name": "Portal",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/portal_loop_sheet_2048.png",
+"meta": "portals-and-vortex/portal_loop.json",
+"size": 2,
+"light": {
+"color": "#c07aff",
+"dim": 5,
+"anim": "pulse",
+"intensity": 0.85
+}
+},
+{
+"id": "portal_open",
+"name": "Portal open",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/portal_open_sheet_2048.png",
+"meta": "portals-and-vortex/portal_open.json",
+"size": 2,
+"light": {
+"color": "#c07aff",
+"dim": 5,
+"anim": "pulse",
+"intensity": 0.85
+}
+},
+{
+"id": "rift_crack_loop",
+"name": "Rift crack",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/rift_crack_loop_sheet_2048.png",
+"meta": "portals-and-vortex/rift_crack_loop.json",
+"size": 2,
+"light": {
+"color": "#c07aff",
+"dim": 5,
+"anim": "pulse",
+"intensity": 0.85
+}
+},
+{
+"id": "sci_fi_gate_loop",
+"name": "Sci fi gate",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/sci_fi_gate_loop_sheet_2048.png",
+"meta": "portals-and-vortex/sci_fi_gate_loop.json",
+"size": 3,
+"light": {
+"color": "#c07aff",
+"dim": 5,
+"anim": "pulse",
+"intensity": 0.85
+}
+},
+{
+"id": "tornado_loop",
+"name": "Tornado",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/tornado_loop_sheet_2048.png",
+"meta": "portals-and-vortex/tornado_loop.json",
+"size": 4
+},
+{
+"id": "warp_tunnel_loop",
+"name": "Warp tunnel",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/warp_tunnel_loop_sheet_2048.png",
+"meta": "portals-and-vortex/warp_tunnel_loop.json",
+"size": 3,
+"light": {
+"color": "#c07aff",
+"dim": 5,
+"anim": "pulse",
+"intensity": 0.85
+}
+},
+{
+"id": "whirlpool_loop",
+"name": "Whirlpool",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/whirlpool_loop_sheet_2048.png",
+"meta": "portals-and-vortex/whirlpool_loop.json",
+"size": 4
+},
+{
+"id": "wormhole_loop",
+"name": "Wormhole",
+"cat": "🌀 Portails et vortex",
+"file": "portals-and-vortex/wormhole_loop_sheet_2048.png",
+"meta": "portals-and-vortex/wormhole_loop.json",
+"size": 3,
+"light": {
+"color": "#c07aff",
+"dim": 5,
+"anim": "pulse",
+"intensity": 0.85
+}
+},
+{
+"id": "blink_flash",
+"name": "Blink flash",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/blink_flash_sheet_2048.png",
+"meta": "teleport-and-spawn/blink_flash.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "cartoon_poof",
+"name": "Cartoon poof",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/cartoon_poof_sheet_2048.png",
+"meta": "teleport-and-spawn/cartoon_poof.json",
+"size": 2
+},
+{
+"id": "digital_materialize",
+"name": "Digital materialize",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/digital_materialize_sheet_2048.png",
+"meta": "teleport-and-spawn/digital_materialize.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "feather_burst",
+"name": "Feather burst",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/feather_burst_sheet_2048.png",
+"meta": "teleport-and-spawn/feather_burst.json",
+"size": 2
+},
+{
+"id": "glitch_teleport",
+"name": "Glitch teleport",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/glitch_teleport_sheet_2048.png",
+"meta": "teleport-and-spawn/glitch_teleport.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "respawn_point_loop",
+"name": "Respawn point",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/respawn_point_loop_sheet_2048.png",
+"meta": "teleport-and-spawn/respawn_point_loop.json",
+"size": 2.5,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "sand_dissolve",
+"name": "Sand dissolve",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/sand_dissolve_sheet_2048.png",
+"meta": "teleport-and-spawn/sand_dissolve.json",
+"size": 2
+},
+{
+"id": "summon_circle",
+"name": "Summon circle",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/summon_circle_sheet_2048.png",
+"meta": "teleport-and-spawn/summon_circle.json",
+"size": 2.5,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "teleport_in",
+"name": "Teleport in",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/teleport_in_sheet_2048.png",
+"meta": "teleport-and-spawn/teleport_in.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "teleport_out_dissolve",
+"name": "Teleport out dissolve",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/teleport_out_dissolve_sheet_2048.png",
+"meta": "teleport-and-spawn/teleport_out_dissolve.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "warp_in_ripple",
+"name": "Warp in ripple",
+"cat": "🌟 Téléportation et apparition",
+"file": "teleport-and-spawn/warp_in_ripple_sheet_2048.png",
+"meta": "teleport-and-spawn/warp_in_ripple.json",
+"size": 2,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "burning_status_loop",
+"name": "Burning status",
+"cat": "💫 États (brûlé, gelé, sommeil…)",
+"file": "status-effects/burning_status_loop_sheet_2048.png",
+"meta": "status-effects/burning_status_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ff8a2a",
+"dim": 2,
+"anim": "flamme",
+"intensity": 0.6
+},
+"temp": 90
+},
+{
+"id": "charmed_hearts_loop",
+"name": "Charmed hearts",
+"cat": "💫 États (brûlé, gelé, sommeil…)",
+"file": "status-effects/charmed_hearts_loop_sheet_2048.png",
+"meta": "status-effects/charmed_hearts_loop.json",
+"size": 1.5
+},
+{
+"id": "confused_swirl_loop",
+"name": "Confused swirl",
+"cat": "💫 États (brûlé, gelé, sommeil…)",
+"file": "status-effects/confused_swirl_loop_sheet_2048.png",
+"meta": "status-effects/confused_swirl_loop.json",
+"size": 1.5
+},
+{
+"id": "frozen_status_loop",
+"name": "Frozen status",
+"cat": "💫 États (brûlé, gelé, sommeil…)",
+"file": "status-effects/frozen_status_loop_sheet_2048.png",
+"meta": "status-effects/frozen_status_loop.json",
+"size": 1.5,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "rage_aura_loop",
+"name": "Rage aura",
+"cat": "💫 États (brûlé, gelé, sommeil…)",
+"file": "status-effects/rage_aura_loop_sheet_2048.png",
+"meta": "status-effects/rage_aura_loop.json",
+"size": 1.5
+},
+{
+"id": "sleep_loop",
+"name": "Sleep",
+"cat": "💫 États (brûlé, gelé, sommeil…)",
+"file": "status-effects/sleep_loop_sheet_2048.png",
+"meta": "status-effects/sleep_loop.json",
+"size": 1.5
+},
+{
+"id": "speed_up_loop",
+"name": "Speed up",
+"cat": "💫 États (brûlé, gelé, sommeil…)",
+"file": "status-effects/speed_up_loop_sheet_2048.png",
+"meta": "status-effects/speed_up_loop.json",
+"size": 1.5
+},
+{
+"id": "stun_stars_loop",
+"name": "Stun stars",
+"cat": "💫 États (brûlé, gelé, sommeil…)",
+"file": "status-effects/stun_stars_loop_sheet_2048.png",
+"meta": "status-effects/stun_stars_loop.json",
+"size": 1.5
+},
+{
+"id": "bullet_impact",
+"name": "Bullet impact",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/bullet_impact_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/bullet_impact.json",
+"size": 1.5
+},
+{
+"id": "combo_hit_burst",
+"name": "Combo hit burst",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/combo_hit_burst_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/combo_hit_burst.json",
+"size": 1.5
+},
+{
+"id": "critical_hit",
+"name": "Critical hit",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/critical_hit_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/critical_hit.json",
+"size": 1.5
+},
+{
+"id": "energy_hit",
+"name": "Energy hit",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/energy_hit_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/energy_hit.json",
+"size": 1.5
+},
+{
+"id": "ground_slam",
+"name": "Ground slam",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/ground_slam_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/ground_slam.json",
+"size": 1.5
+},
+{
+"id": "guard_block_flash",
+"name": "Guard block flash",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/guard_block_flash_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/guard_block_flash.json",
+"size": 1.5
+},
+{
+"id": "hit_star_flash",
+"name": "Hit star flash",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/hit_star_flash_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/hit_star_flash.json",
+"size": 1.5
+},
+{
+"id": "impact_ring",
+"name": "Impact ring",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/impact_ring_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/impact_ring.json",
+"size": 1.5
+},
+{
+"id": "magic_hit",
+"name": "Magic hit",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/magic_hit_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/magic_hit.json",
+"size": 1.5
+},
+{
+"id": "punch_impact",
+"name": "Punch impact",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/punch_impact_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/punch_impact.json",
+"size": 1.5
+},
+{
+"id": "slash_hit",
+"name": "Slash hit",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/slash_hit_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/slash_hit.json",
+"size": 1.5
+},
+{
+"id": "slime_splat_hit",
+"name": "Slime splat hit",
+"cat": "💢 Impacts et coups",
+"file": "hit-flashes-and-impacts/slime_splat_hit_sheet_2048.png",
+"meta": "hit-flashes-and-impacts/slime_splat_hit.json",
+"size": 1.5
+},
+{
+"id": "axe_chop",
+"name": "Axe chop",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/axe_chop_sheet_2048.png",
+"meta": "sword-slashes-and-trails/axe_chop.json",
+"size": 1.5
+},
+{
+"id": "claw_slash",
+"name": "Claw slash",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/claw_slash_sheet_2048.png",
+"meta": "sword-slashes-and-trails/claw_slash.json",
+"size": 1.5
+},
+{
+"id": "dash_streak",
+"name": "Dash streak",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/dash_streak_sheet_2048.png",
+"meta": "sword-slashes-and-trails/dash_streak.json",
+"size": 1.5
+},
+{
+"id": "energy_blade_trail",
+"name": "Energy blade trail",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/energy_blade_trail_sheet_2048.png",
+"meta": "sword-slashes-and-trails/energy_blade_trail.json",
+"size": 1.5
+},
+{
+"id": "heavy_slash",
+"name": "Heavy slash",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/heavy_slash_sheet_2048.png",
+"meta": "sword-slashes-and-trails/heavy_slash.json",
+"size": 1.5
+},
+{
+"id": "ice_slash",
+"name": "Ice slash",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/ice_slash_sheet_2048.png",
+"meta": "sword-slashes-and-trails/ice_slash.json",
+"size": 1.5,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "kick_arc",
+"name": "Kick arc",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/kick_arc_sheet_2048.png",
+"meta": "sword-slashes-and-trails/kick_arc.json",
+"size": 1.5
+},
+{
+"id": "spin_slash",
+"name": "Spin slash",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/spin_slash_sheet_2048.png",
+"meta": "sword-slashes-and-trails/spin_slash.json",
+"size": 1.5
+},
+{
+"id": "sword_slash_arc",
+"name": "Sword slash arc",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/sword_slash_arc_sheet_2048.png",
+"meta": "sword-slashes-and-trails/sword_slash_arc.json",
+"size": 1.5
+},
+{
+"id": "thrust_stab",
+"name": "Thrust stab",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/thrust_stab_sheet_2048.png",
+"meta": "sword-slashes-and-trails/thrust_stab.json",
+"size": 1.5
+},
+{
+"id": "upward_slash",
+"name": "Upward slash",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/upward_slash_sheet_2048.png",
+"meta": "sword-slashes-and-trails/upward_slash.json",
+"size": 1.5
+},
+{
+"id": "whip_crack",
+"name": "Whip crack",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/whip_crack_sheet_2048.png",
+"meta": "sword-slashes-and-trails/whip_crack.json",
+"size": 1.5
+},
+{
+"id": "x_cross_slash",
+"name": "X cross slash",
+"cat": "⚔ Coups d’arme et traînées",
+"file": "sword-slashes-and-trails/x_cross_slash_sheet_2048.png",
+"meta": "sword-slashes-and-trails/x_cross_slash.json",
+"size": 1.5
+},
+{
+"id": "flare_gun_shot",
+"name": "Flare gun shot",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/flare_gun_shot_sheet_2048.png",
+"meta": "muzzle-flashes/flare_gun_shot.json",
+"size": 2,
+"light": {
+"color": "#ffd27f",
+"dim": 5,
+"anim": "clignote",
+"intensity": 0.8
+},
+"temp": 200
+},
+{
+"id": "minigun_fire_loop",
+"name": "Minigun fire",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/minigun_fire_loop_sheet_2048.png",
+"meta": "muzzle-flashes/minigun_fire_loop.json",
+"size": 2,
+"light": {
+"color": "#ffd27f",
+"dim": 4,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 150
+},
+{
+"id": "muzzle_flash_cannon",
+"name": "Muzzle flash cannon",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/muzzle_flash_cannon_sheet_2048.png",
+"meta": "muzzle-flashes/muzzle_flash_cannon.json",
+"size": 1.5,
+"light": {
+"color": "#ffd27f",
+"dim": 4,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 150
+},
+{
+"id": "muzzle_flash_front_loop",
+"name": "Muzzle flash front",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/muzzle_flash_front_loop_sheet_2048.png",
+"meta": "muzzle-flashes/muzzle_flash_front_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffd27f",
+"dim": 4,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 150
+},
+{
+"id": "muzzle_flash_laser",
+"name": "Muzzle flash laser",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/muzzle_flash_laser_sheet_2048.png",
+"meta": "muzzle-flashes/muzzle_flash_laser.json",
+"size": 4,
+"light": {
+"color": "#ff3040",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.8
+}
+},
+{
+"id": "muzzle_flash_pistol",
+"name": "Muzzle flash pistol",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/muzzle_flash_pistol_sheet_2048.png",
+"meta": "muzzle-flashes/muzzle_flash_pistol.json",
+"size": 1.5,
+"light": {
+"color": "#ffd27f",
+"dim": 4,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 150
+},
+{
+"id": "muzzle_flash_rifle_loop",
+"name": "Muzzle flash rifle",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/muzzle_flash_rifle_loop_sheet_2048.png",
+"meta": "muzzle-flashes/muzzle_flash_rifle_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffd27f",
+"dim": 4,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 150
+},
+{
+"id": "muzzle_flash_shotgun",
+"name": "Muzzle flash shotgun",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/muzzle_flash_shotgun_sheet_2048.png",
+"meta": "muzzle-flashes/muzzle_flash_shotgun.json",
+"size": 1.5,
+"light": {
+"color": "#ffd27f",
+"dim": 4,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 150
+},
+{
+"id": "muzzle_flash_sniper",
+"name": "Muzzle flash sniper",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/muzzle_flash_sniper_sheet_2048.png",
+"meta": "muzzle-flashes/muzzle_flash_sniper.json",
+"size": 1.5,
+"light": {
+"color": "#ffd27f",
+"dim": 4,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 150
+},
+{
+"id": "muzzle_smoke_wisp",
+"name": "Muzzle smoke wisp",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/muzzle_smoke_wisp_sheet_2048.png",
+"meta": "muzzle-flashes/muzzle_smoke_wisp.json",
+"size": 1,
+"temp": 60
+},
+{
+"id": "plasma_rifle_shot",
+"name": "Plasma rifle shot",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/plasma_rifle_shot_sheet_2048.png",
+"meta": "muzzle-flashes/plasma_rifle_shot.json",
+"size": 2,
+"light": {
+"color": "#7ad8ff",
+"dim": 8,
+"anim": "clignote",
+"intensity": 0.95
+},
+"temp": 300
+},
+{
+"id": "suppressed_pistol_shot",
+"name": "Suppressed pistol shot",
+"cat": "🔫 Tirs d’armes à feu",
+"file": "muzzle-flashes/suppressed_pistol_shot_sheet_2048.png",
+"meta": "muzzle-flashes/suppressed_pistol_shot.json",
+"size": 1.5,
+"light": {
+"color": "#ffd27f",
+"dim": 4,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 150
+},
+{
+"id": "chimney_smoke_loop",
+"name": "Chimney smoke",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/chimney_smoke_loop_sheet_2048.png",
+"meta": "smoke-and-dust/chimney_smoke_loop.json",
+"size": 3,
+"temp": 60
+},
+{
+"id": "dark_smoke_puff",
+"name": "Dark smoke puff",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/dark_smoke_puff_sheet_2048.png",
+"meta": "smoke-and-dust/dark_smoke_puff.json",
+"size": 2
+},
+{
+"id": "dust_cloud",
+"name": "Dust cloud",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/dust_cloud_sheet_2048.png",
+"meta": "smoke-and-dust/dust_cloud.json",
+"size": 2
+},
+{
+"id": "dust_devil_loop",
+"name": "Dust devil",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/dust_devil_loop_sheet_2048.png",
+"meta": "smoke-and-dust/dust_devil_loop.json",
+"size": 4
+},
+{
+"id": "exhaust_puffs_loop",
+"name": "Exhaust puffs",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/exhaust_puffs_loop_sheet_2048.png",
+"meta": "smoke-and-dust/exhaust_puffs_loop.json",
+"size": 3,
+"temp": 60
+},
+{
+"id": "ground_fog_loop",
+"name": "Ground fog",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/ground_fog_loop_sheet_2048.png",
+"meta": "smoke-and-dust/ground_fog_loop.json",
+"size": 4
+},
+{
+"id": "landing_dust",
+"name": "Landing dust",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/landing_dust_sheet_2048.png",
+"meta": "smoke-and-dust/landing_dust.json",
+"size": 2
+},
+{
+"id": "signal_smoke_loop",
+"name": "Signal smoke",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/signal_smoke_loop_sheet_2048.png",
+"meta": "smoke-and-dust/signal_smoke_loop.json",
+"size": 3,
+"temp": 60
+},
+{
+"id": "smoke_column_loop",
+"name": "Smoke column",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/smoke_column_loop_sheet_2048.png",
+"meta": "smoke-and-dust/smoke_column_loop.json",
+"size": 3,
+"temp": 60
+},
+{
+"id": "smoke_puff",
+"name": "Smoke puff",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/smoke_puff_sheet_2048.png",
+"meta": "smoke-and-dust/smoke_puff.json",
+"size": 2
+},
+{
+"id": "smoke_ring",
+"name": "Smoke ring",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/smoke_ring_sheet_2048.png",
+"meta": "smoke-and-dust/smoke_ring.json",
+"size": 2
+},
+{
+"id": "steam_burst",
+"name": "Steam burst",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/steam_burst_sheet_2048.png",
+"meta": "smoke-and-dust/steam_burst.json",
+"size": 2,
+"temp": 100
+},
+{
+"id": "tire_smoke_loop",
+"name": "Tire smoke",
+"cat": "💨 Fumée et poussière",
+"file": "smoke-and-dust/tire_smoke_loop_sheet_2048.png",
+"meta": "smoke-and-dust/tire_smoke_loop.json",
+"size": 3,
+"temp": 60
+},
+{
+"id": "acid_splash",
+"name": "Acid splash",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/acid_splash_sheet_2048.png",
+"meta": "poison-and-gas-clouds/acid_splash.json",
+"size": 2.5,
+"light": {
+"color": "#9cff3a",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "bubbling_swamp_loop",
+"name": "Bubbling swamp",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/bubbling_swamp_loop_sheet_2048.png",
+"meta": "poison-and-gas-clouds/bubbling_swamp_loop.json",
+"size": 2.5,
+"light": {
+"color": "#9cff3a",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "gas_leak_jet_loop",
+"name": "Gas leak jet",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/gas_leak_jet_loop_sheet_2048.png",
+"meta": "poison-and-gas-clouds/gas_leak_jet_loop.json",
+"size": 3
+},
+{
+"id": "infected_spores_loop",
+"name": "Infected spores",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/infected_spores_loop_sheet_2048.png",
+"meta": "poison-and-gas-clouds/infected_spores_loop.json",
+"size": 2.5,
+"light": {
+"color": "#9cff3a",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "miasma_ground_loop",
+"name": "Miasma ground",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/miasma_ground_loop_sheet_2048.png",
+"meta": "poison-and-gas-clouds/miasma_ground_loop.json",
+"size": 2.5,
+"light": {
+"color": "#9cff3a",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "poison_cloud_loop",
+"name": "Poison cloud",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/poison_cloud_loop_sheet_2048.png",
+"meta": "poison-and-gas-clouds/poison_cloud_loop.json",
+"size": 2.5,
+"light": {
+"color": "#9cff3a",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "poison_status_loop",
+"name": "Poison status",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/poison_status_loop_sheet_2048.png",
+"meta": "poison-and-gas-clouds/poison_status_loop.json",
+"size": 2.5,
+"light": {
+"color": "#9cff3a",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "radiation_glow_loop",
+"name": "Radiation glow",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/radiation_glow_loop_sheet_2048.png",
+"meta": "poison-and-gas-clouds/radiation_glow_loop.json",
+"size": 3,
+"light": {
+"color": "#7dff3a",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+},
+"temp": 45
+},
+{
+"id": "smoke_bomb",
+"name": "Smoke bomb",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/smoke_bomb_sheet_2048.png",
+"meta": "poison-and-gas-clouds/smoke_bomb.json",
+"size": 3
+},
+{
+"id": "spore_burst",
+"name": "Spore burst",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/spore_burst_sheet_2048.png",
+"meta": "poison-and-gas-clouds/spore_burst.json",
+"size": 2.5,
+"light": {
+"color": "#9cff3a",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "toxic_goo_bubbles_loop",
+"name": "Toxic goo bubbles",
+"cat": "☣ Poison et gaz",
+"file": "poison-and-gas-clouds/toxic_goo_bubbles_loop_sheet_2048.png",
+"meta": "poison-and-gas-clouds/toxic_goo_bubbles_loop.json",
+"size": 2.5,
+"light": {
+"color": "#9cff3a",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+}
+},
+{
+"id": "boat_wake_loop",
+"name": "Boat wake",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/boat_wake_loop_sheet_2048.png",
+"meta": "water-splashes-and-ripples/boat_wake_loop.json",
+"size": 2
+},
+{
+"id": "dripping_loop",
+"name": "Dripping",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/dripping_loop_sheet_2048.png",
+"meta": "water-splashes-and-ripples/dripping_loop.json",
+"size": 2
+},
+{
+"id": "droplet_splash_small",
+"name": "Droplet splash small",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/droplet_splash_small_sheet_2048.png",
+"meta": "water-splashes-and-ripples/droplet_splash_small.json",
+"size": 2
+},
+{
+"id": "puddle_step_splash",
+"name": "Puddle step splash",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/puddle_step_splash_sheet_2048.png",
+"meta": "water-splashes-and-ripples/puddle_step_splash.json",
+"size": 2
+},
+{
+"id": "rain_ripples_loop",
+"name": "Rain ripples",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/rain_ripples_loop_sheet_2048.png",
+"meta": "water-splashes-and-ripples/rain_ripples_loop.json",
+"size": 2
+},
+{
+"id": "underwater_bubbles_loop",
+"name": "Underwater bubbles",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/underwater_bubbles_loop_sheet_2048.png",
+"meta": "water-splashes-and-ripples/underwater_bubbles_loop.json",
+"size": 2
+},
+{
+"id": "water_geyser_burst",
+"name": "Water geyser burst",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/water_geyser_burst_sheet_2048.png",
+"meta": "water-splashes-and-ripples/water_geyser_burst.json",
+"size": 4,
+"temp": 12
+},
+{
+"id": "water_ripple_loop",
+"name": "Water ripple",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/water_ripple_loop_sheet_2048.png",
+"meta": "water-splashes-and-ripples/water_ripple_loop.json",
+"size": 2
+},
+{
+"id": "water_splash",
+"name": "Water splash",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/water_splash_sheet_2048.png",
+"meta": "water-splashes-and-ripples/water_splash.json",
+"size": 2
+},
+{
+"id": "water_stream_loop",
+"name": "Water stream",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/water_stream_loop_sheet_2048.png",
+"meta": "water-splashes-and-ripples/water_stream_loop.json",
+"size": 2
+},
+{
+"id": "waterfall_loop",
+"name": "Waterfall",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/waterfall_loop_sheet_2048.png",
+"meta": "water-splashes-and-ripples/waterfall_loop.json",
+"size": 4,
+"temp": 12
+},
+{
+"id": "wave_crash",
+"name": "Wave crash",
+"cat": "💧 Eau, éclaboussures, vagues",
+"file": "water-splashes-and-ripples/wave_crash_sheet_2048.png",
+"meta": "water-splashes-and-ripples/wave_crash.json",
+"size": 4,
+"temp": 12
+},
+{
+"id": "ash_fall_loop",
+"name": "Ash fall",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/ash_fall_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/ash_fall_loop.json",
+"size": 10,
+"temp": 40,
+"overlay": true
+},
+{
+"id": "blizzard_loop",
+"name": "Blizzard",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/blizzard_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/blizzard_loop.json",
+"size": 10,
+"temp": -10,
+"overlay": true
+},
+{
+"id": "falling_leaves_loop",
+"name": "Falling leaves",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/falling_leaves_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/falling_leaves_loop.json",
+"size": 10,
+"overlay": true
+},
+{
+"id": "falling_petals_loop",
+"name": "Falling petals",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/falling_petals_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/falling_petals_loop.json",
+"size": 10,
+"overlay": true
+},
+{
+"id": "fog_overlay_loop",
+"name": "Fog overlay",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/fog_overlay_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/fog_overlay_loop.json",
+"size": 10,
+"overlay": true
+},
+{
+"id": "hail_loop",
+"name": "Hail",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/hail_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/hail_loop.json",
+"size": 10,
+"temp": -10,
+"overlay": true
+},
+{
+"id": "rain_heavy_loop",
+"name": "Rain heavy",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/rain_heavy_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/rain_heavy_loop.json",
+"size": 10,
+"overlay": true
+},
+{
+"id": "rain_light_loop",
+"name": "Rain light",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/rain_light_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/rain_light_loop.json",
+"size": 10,
+"overlay": true
+},
+{
+"id": "rain_splashes_loop",
+"name": "Rain splashes",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/rain_splashes_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/rain_splashes_loop.json",
+"size": 10,
+"overlay": true
+},
+{
+"id": "sandstorm_loop",
+"name": "Sandstorm",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/sandstorm_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/sandstorm_loop.json",
+"size": 10,
+"overlay": true
+},
+{
+"id": "snow_light_loop",
+"name": "Snow light",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/snow_light_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/snow_light_loop.json",
+"size": 10,
+"temp": -10,
+"overlay": true
+},
+{
+"id": "thunderstorm_loop",
+"name": "Thunderstorm",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/thunderstorm_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/thunderstorm_loop.json",
+"size": 10,
+"light": {
+"color": "#dff4ff",
+"dim": 14,
+"anim": "vacillement",
+"intensity": 0.9
+},
+"overlay": true
+},
+{
+"id": "window_raindrops_loop",
+"name": "Window raindrops",
+"cat": "🌧 Météo (pluie, neige, brouillard…)",
+"file": "rain-and-snow-overlays/window_raindrops_loop_sheet_2048.png",
+"meta": "rain-and-snow-overlays/window_raindrops_loop.json",
+"size": 10,
+"overlay": true
+},
+{
+"id": "butterflies_loop",
+"name": "Butterflies",
+"cat": "🍃 Nature et ambiance",
+"file": "nature-and-ambient/butterflies_loop_sheet_2048.png",
+"meta": "nature-and-ambient/butterflies_loop.json",
+"size": 4
+},
+{
+"id": "dandelion_seeds_loop",
+"name": "Dandelion seeds",
+"cat": "🍃 Nature et ambiance",
+"file": "nature-and-ambient/dandelion_seeds_loop_sheet_2048.png",
+"meta": "nature-and-ambient/dandelion_seeds_loop.json",
+"size": 4
+},
+{
+"id": "dust_motes_sunbeam_loop",
+"name": "Dust motes sunbeam",
+"cat": "🍃 Nature et ambiance",
+"file": "nature-and-ambient/dust_motes_sunbeam_loop_sheet_2048.png",
+"meta": "nature-and-ambient/dust_motes_sunbeam_loop.json",
+"size": 5,
+"light": {
+"color": "#fff2c4",
+"dim": 4,
+"anim": "aucune",
+"intensity": 0.5
+}
+},
+{
+"id": "fireflies_loop",
+"name": "Fireflies",
+"cat": "🍃 Nature et ambiance",
+"file": "nature-and-ambient/fireflies_loop_sheet_2048.png",
+"meta": "nature-and-ambient/fireflies_loop.json",
+"size": 4,
+"light": {
+"color": "#d8ff7a",
+"dim": 1.5,
+"anim": "pulse",
+"intensity": 0.4
+}
+},
+{
+"id": "god_rays_loop",
+"name": "God rays",
+"cat": "🍃 Nature et ambiance",
+"file": "nature-and-ambient/god_rays_loop_sheet_2048.png",
+"meta": "nature-and-ambient/god_rays_loop.json",
+"size": 5,
+"light": {
+"color": "#fff2c4",
+"dim": 4,
+"anim": "aucune",
+"intensity": 0.5
+}
+},
+{
+"id": "pollen_drift_loop",
+"name": "Pollen drift",
+"cat": "🍃 Nature et ambiance",
+"file": "nature-and-ambient/pollen_drift_loop_sheet_2048.png",
+"meta": "nature-and-ambient/pollen_drift_loop.json",
+"size": 4
+},
+{
+"id": "water_glints_loop",
+"name": "Water glints",
+"cat": "🍃 Nature et ambiance",
+"file": "nature-and-ambient/water_glints_loop_sheet_2048.png",
+"meta": "nature-and-ambient/water_glints_loop.json",
+"size": 4
+},
+{
+"id": "wind_wisps_loop",
+"name": "Wind wisps",
+"cat": "🍃 Nature et ambiance",
+"file": "nature-and-ambient/wind_wisps_loop_sheet_2048.png",
+"meta": "nature-and-ambient/wind_wisps_loop.json",
+"size": 4
+},
+{
+"id": "brick_crumble",
+"name": "Brick crumble",
+"cat": "🧱 Débris et destruction",
+"file": "debris-and-destruction/brick_crumble_sheet_2048.png",
+"meta": "debris-and-destruction/brick_crumble.json",
+"size": 3
+},
+{
+"id": "building_collapse_dust",
+"name": "Building collapse dust",
+"cat": "🧱 Débris et destruction",
+"file": "debris-and-destruction/building_collapse_dust_sheet_2048.png",
+"meta": "debris-and-destruction/building_collapse_dust.json",
+"size": 6
+},
+{
+"id": "dirt_clod_burst",
+"name": "Dirt clod burst",
+"cat": "🧱 Débris et destruction",
+"file": "debris-and-destruction/dirt_clod_burst_sheet_2048.png",
+"meta": "debris-and-destruction/dirt_clod_burst.json",
+"size": 3
+},
+{
+"id": "falling_rubble_loop",
+"name": "Falling rubble",
+"cat": "🧱 Débris et destruction",
+"file": "debris-and-destruction/falling_rubble_loop_sheet_2048.png",
+"meta": "debris-and-destruction/falling_rubble_loop.json",
+"size": 3
+},
+{
+"id": "glass_shatter",
+"name": "Glass shatter",
+"cat": "🧱 Débris et destruction",
+"file": "debris-and-destruction/glass_shatter_sheet_2048.png",
+"meta": "debris-and-destruction/glass_shatter.json",
+"size": 3
+},
+{
+"id": "metal_scrap_burst",
+"name": "Metal scrap burst",
+"cat": "🧱 Débris et destruction",
+"file": "debris-and-destruction/metal_scrap_burst_sheet_2048.png",
+"meta": "debris-and-destruction/metal_scrap_burst.json",
+"size": 3
+},
+{
+"id": "rock_debris_burst",
+"name": "Rock debris burst",
+"cat": "🧱 Débris et destruction",
+"file": "debris-and-destruction/rock_debris_burst_sheet_2048.png",
+"meta": "debris-and-destruction/rock_debris_burst.json",
+"size": 3
+},
+{
+"id": "wood_splinters",
+"name": "Wood splinters",
+"cat": "🧱 Débris et destruction",
+"file": "debris-and-destruction/wood_splinters_sheet_2048.png",
+"meta": "debris-and-destruction/wood_splinters.json",
+"size": 3
+},
+{
+"id": "footstep_dust",
+"name": "Footstep dust",
+"cat": "👣 Pas et sol",
+"file": "footsteps-and-ground/footstep_dust_sheet_2048.png",
+"meta": "footsteps-and-ground/footstep_dust.json",
+"size": 1
+},
+{
+"id": "grass_rustle",
+"name": "Grass rustle",
+"cat": "👣 Pas et sol",
+"file": "footsteps-and-ground/grass_rustle_sheet_2048.png",
+"meta": "footsteps-and-ground/grass_rustle.json",
+"size": 1
+},
+{
+"id": "heavy_landing_crack",
+"name": "Heavy landing crack",
+"cat": "👣 Pas et sol",
+"file": "footsteps-and-ground/heavy_landing_crack_sheet_2048.png",
+"meta": "footsteps-and-ground/heavy_landing_crack.json",
+"size": 1
+},
+{
+"id": "mud_splat",
+"name": "Mud splat",
+"cat": "👣 Pas et sol",
+"file": "footsteps-and-ground/mud_splat_sheet_2048.png",
+"meta": "footsteps-and-ground/mud_splat.json",
+"size": 1
+},
+{
+"id": "sand_kick",
+"name": "Sand kick",
+"cat": "👣 Pas et sol",
+"file": "footsteps-and-ground/sand_kick_sheet_2048.png",
+"meta": "footsteps-and-ground/sand_kick.json",
+"size": 1
+},
+{
+"id": "shallow_water_run_splash",
+"name": "Shallow water run splash",
+"cat": "👣 Pas et sol",
+"file": "footsteps-and-ground/shallow_water_run_splash_sheet_2048.png",
+"meta": "footsteps-and-ground/shallow_water_run_splash.json",
+"size": 1
+},
+{
+"id": "slide_dust_trail",
+"name": "Slide dust trail",
+"cat": "👣 Pas et sol",
+"file": "footsteps-and-ground/slide_dust_trail_sheet_2048.png",
+"meta": "footsteps-and-ground/slide_dust_trail.json",
+"size": 1
+},
+{
+"id": "snow_kick",
+"name": "Snow kick",
+"cat": "👣 Pas et sol",
+"file": "footsteps-and-ground/snow_kick_sheet_2048.png",
+"meta": "footsteps-and-ground/snow_kick.json",
+"size": 2,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15
+},
+{
+"id": "circuit_traces_loop",
+"name": "Circuit traces",
+"cat": "🖥 Science-fiction et technologie",
+"file": "sci-fi-tech/circuit_traces_loop_sheet_2048.png",
+"meta": "sci-fi-tech/circuit_traces_loop.json",
+"size": 2,
+"light": {
+"color": "#4fc3f7",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "data_stream_loop",
+"name": "Data stream",
+"cat": "🖥 Science-fiction et technologie",
+"file": "sci-fi-tech/data_stream_loop_sheet_2048.png",
+"meta": "sci-fi-tech/data_stream_loop.json",
+"size": 2,
+"light": {
+"color": "#4fc3f7",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "glitch_burst",
+"name": "Glitch burst",
+"cat": "🖥 Science-fiction et technologie",
+"file": "sci-fi-tech/glitch_burst_sheet_2048.png",
+"meta": "sci-fi-tech/glitch_burst.json",
+"size": 2,
+"light": {
+"color": "#4fc3f7",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "hex_grid_pulse_loop",
+"name": "Hex grid pulse",
+"cat": "🖥 Science-fiction et technologie",
+"file": "sci-fi-tech/hex_grid_pulse_loop_sheet_2048.png",
+"meta": "sci-fi-tech/hex_grid_pulse_loop.json",
+"size": 2,
+"light": {
+"color": "#4fc3f7",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "holo_rings_loop",
+"name": "Holo rings",
+"cat": "🖥 Science-fiction et technologie",
+"file": "sci-fi-tech/holo_rings_loop_sheet_2048.png",
+"meta": "sci-fi-tech/holo_rings_loop.json",
+"size": 2,
+"light": {
+"color": "#4fc3f7",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "hologram_flicker_loop",
+"name": "Hologram flicker",
+"cat": "🖥 Science-fiction et technologie",
+"file": "sci-fi-tech/hologram_flicker_loop_sheet_2048.png",
+"meta": "sci-fi-tech/hologram_flicker_loop.json",
+"size": 2,
+"light": {
+"color": "#4fc3f7",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "reactor_core_loop",
+"name": "Reactor core",
+"cat": "🖥 Science-fiction et technologie",
+"file": "sci-fi-tech/reactor_core_loop_sheet_2048.png",
+"meta": "sci-fi-tech/reactor_core_loop.json",
+"size": 2.5,
+"light": {
+"color": "#4fc3f7",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": 300
+},
+{
+"id": "target_lock_reticle",
+"name": "Target lock reticle",
+"cat": "🖥 Science-fiction et technologie",
+"file": "sci-fi-tech/target_lock_reticle_sheet_2048.png",
+"meta": "sci-fi-tech/target_lock_reticle.json",
+"size": 2,
+"light": {
+"color": "#4fc3f7",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "booster_ignite",
+"name": "Booster ignite",
+"cat": "🚀 Réacteurs et propulseurs",
+"file": "thrusters-and-jets/booster_ignite_sheet_2048.png",
+"meta": "thrusters-and-jets/booster_ignite.json",
+"size": 2,
+"light": {
+"color": "#8fd8ff",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.85
+},
+"temp": 900
+},
+{
+"id": "hover_pad_glow_loop",
+"name": "Hover pad glow",
+"cat": "🚀 Réacteurs et propulseurs",
+"file": "thrusters-and-jets/hover_pad_glow_loop_sheet_2048.png",
+"meta": "thrusters-and-jets/hover_pad_glow_loop.json",
+"size": 1.5,
+"light": {
+"color": "#4fc3f7",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": 150
+},
+{
+"id": "ion_thruster_loop",
+"name": "Ion thruster",
+"cat": "🚀 Réacteurs et propulseurs",
+"file": "thrusters-and-jets/ion_thruster_loop_sheet_2048.png",
+"meta": "thrusters-and-jets/ion_thruster_loop.json",
+"size": 1.5,
+"light": {
+"color": "#4fc3f7",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": 150
+},
+{
+"id": "jet_afterburner_loop",
+"name": "Jet afterburner",
+"cat": "🚀 Réacteurs et propulseurs",
+"file": "thrusters-and-jets/jet_afterburner_loop_sheet_2048.png",
+"meta": "thrusters-and-jets/jet_afterburner_loop.json",
+"size": 2,
+"light": {
+"color": "#8fd8ff",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.85
+},
+"temp": 900
+},
+{
+"id": "jetpack_flames_loop",
+"name": "Jetpack flames",
+"cat": "🚀 Réacteurs et propulseurs",
+"file": "thrusters-and-jets/jetpack_flames_loop_sheet_2048.png",
+"meta": "thrusters-and-jets/jetpack_flames_loop.json",
+"size": 2,
+"light": {
+"color": "#8fd8ff",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.85
+},
+"temp": 900
+},
+{
+"id": "rcs_thruster_puffs_loop",
+"name": "Rcs thruster puffs",
+"cat": "🚀 Réacteurs et propulseurs",
+"file": "thrusters-and-jets/rcs_thruster_puffs_loop_sheet_2048.png",
+"meta": "thrusters-and-jets/rcs_thruster_puffs_loop.json",
+"size": 1.5
+},
+{
+"id": "rocket_launch_smoke",
+"name": "Rocket launch smoke",
+"cat": "🚀 Réacteurs et propulseurs",
+"file": "thrusters-and-jets/rocket_launch_smoke_sheet_2048.png",
+"meta": "thrusters-and-jets/rocket_launch_smoke.json",
+"size": 4,
+"temp": 200
+},
+{
+"id": "rocket_thrust_loop",
+"name": "Rocket thrust",
+"cat": "🚀 Réacteurs et propulseurs",
+"file": "thrusters-and-jets/rocket_thrust_loop_sheet_2048.png",
+"meta": "thrusters-and-jets/rocket_thrust_loop.json",
+"size": 2,
+"light": {
+"color": "#8fd8ff",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.85
+},
+"temp": 900
+},
+{
+"id": "car_landing_dust",
+"name": "Car landing dust",
+"cat": "🚗 Véhicules",
+"file": "vehicle-fx/car_landing_dust_sheet_2048.png",
+"meta": "vehicle-fx/car_landing_dust.json",
+"size": 3
+},
+{
+"id": "crash_impact",
+"name": "Crash impact",
+"cat": "🚗 Véhicules",
+"file": "vehicle-fx/crash_impact_sheet_2048.png",
+"meta": "vehicle-fx/crash_impact.json",
+"size": 3
+},
+{
+"id": "drift_sparks_loop",
+"name": "Drift sparks",
+"cat": "🚗 Véhicules",
+"file": "vehicle-fx/drift_sparks_loop_sheet_2048.png",
+"meta": "vehicle-fx/drift_sparks_loop.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 200
+},
+{
+"id": "engine_smoke_loop",
+"name": "Engine smoke",
+"cat": "🚗 Véhicules",
+"file": "vehicle-fx/engine_smoke_loop_sheet_2048.png",
+"meta": "vehicle-fx/engine_smoke_loop.json",
+"size": 3,
+"temp": 60
+},
+{
+"id": "exhaust_backfire",
+"name": "Exhaust backfire",
+"cat": "🚗 Véhicules",
+"file": "vehicle-fx/exhaust_backfire_sheet_2048.png",
+"meta": "vehicle-fx/exhaust_backfire.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 200
+},
+{
+"id": "nitro_boost_flame_loop",
+"name": "Nitro boost flame",
+"cat": "🚗 Véhicules",
+"file": "vehicle-fx/nitro_boost_flame_loop_sheet_2048.png",
+"meta": "vehicle-fx/nitro_boost_flame_loop.json",
+"size": 2,
+"light": {
+"color": "#8fd8ff",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.85
+},
+"temp": 900
+},
+{
+"id": "speed_lines_loop",
+"name": "Speed lines",
+"cat": "🚗 Véhicules",
+"file": "vehicle-fx/speed_lines_loop_sheet_2048.png",
+"meta": "vehicle-fx/speed_lines_loop.json",
+"size": 3
+},
+{
+"id": "taillight_trails_loop",
+"name": "Taillight trails",
+"cat": "🚗 Véhicules",
+"file": "vehicle-fx/taillight_trails_loop_sheet_2048.png",
+"meta": "vehicle-fx/taillight_trails_loop.json",
+"size": 3
+},
+{
+"id": "confetti_burst",
+"name": "Confetti burst",
+"cat": "🎉 Fête et confettis",
+"file": "celebration-and-confetti/confetti_burst_sheet_2048.png",
+"meta": "celebration-and-confetti/confetti_burst.json",
+"size": 4
+},
+{
+"id": "confetti_rain_loop",
+"name": "Confetti rain",
+"cat": "🎉 Fête et confettis",
+"file": "celebration-and-confetti/confetti_rain_loop_sheet_2048.png",
+"meta": "celebration-and-confetti/confetti_rain_loop.json",
+"size": 4
+},
+{
+"id": "firework_crossette",
+"name": "Firework crossette",
+"cat": "🎉 Fête et confettis",
+"file": "celebration-and-confetti/firework_crossette_sheet_2048.png",
+"meta": "celebration-and-confetti/firework_crossette.json",
+"size": 5,
+"light": {
+"color": "#ffd27f",
+"dim": 5,
+"anim": "clignote",
+"intensity": 0.8
+},
+"temp": 150
+},
+{
+"id": "firework_willow",
+"name": "Firework willow",
+"cat": "🎉 Fête et confettis",
+"file": "celebration-and-confetti/firework_willow_sheet_2048.png",
+"meta": "celebration-and-confetti/firework_willow.json",
+"size": 5,
+"light": {
+"color": "#ffd27f",
+"dim": 5,
+"anim": "clignote",
+"intensity": 0.8
+},
+"temp": 150
+},
+{
+"id": "party_popper",
+"name": "Party popper",
+"cat": "🎉 Fête et confettis",
+"file": "celebration-and-confetti/party_popper_sheet_2048.png",
+"meta": "celebration-and-confetti/party_popper.json",
+"size": 4
+},
+{
+"id": "star_shower_burst",
+"name": "Star shower burst",
+"cat": "🎉 Fête et confettis",
+"file": "celebration-and-confetti/star_shower_burst_sheet_2048.png",
+"meta": "celebration-and-confetti/star_shower_burst.json",
+"size": 4
+},
+{
+"id": "streamer_burst",
+"name": "Streamer burst",
+"cat": "🎉 Fête et confettis",
+"file": "celebration-and-confetti/streamer_burst_sheet_2048.png",
+"meta": "celebration-and-confetti/streamer_burst.json",
+"size": 4
+},
+{
+"id": "victory_sunburst_loop",
+"name": "Victory sunburst",
+"cat": "🎉 Fête et confettis",
+"file": "celebration-and-confetti/victory_sunburst_loop_sheet_2048.png",
+"meta": "celebration-and-confetti/victory_sunburst_loop.json",
+"size": 4
+},
+{
+"id": "chest_open_burst",
+"name": "Chest open burst",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/chest_open_burst_sheet_2048.png",
+"meta": "pickup-glows-and-shines/chest_open_burst.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "coin_sparkle_loop",
+"name": "Coin sparkle",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/coin_sparkle_loop_sheet_2048.png",
+"meta": "pickup-glows-and-shines/coin_sparkle_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "collect_burst",
+"name": "Collect burst",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/collect_burst_sheet_2048.png",
+"meta": "pickup-glows-and-shines/collect_burst.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "halo_pulse_loop",
+"name": "Halo pulse",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/halo_pulse_loop_sheet_2048.png",
+"meta": "pickup-glows-and-shines/halo_pulse_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "heart_pickup_glow_loop",
+"name": "Heart pickup glow",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/heart_pickup_glow_loop_sheet_2048.png",
+"meta": "pickup-glows-and-shines/heart_pickup_glow_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "item_shine_sweep",
+"name": "Item shine sweep",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/item_shine_sweep_sheet_2048.png",
+"meta": "pickup-glows-and-shines/item_shine_sweep.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "loot_beam_loop",
+"name": "Loot beam",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/loot_beam_loop_sheet_2048.png",
+"meta": "pickup-glows-and-shines/loot_beam_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "orbiting_sparkles_loop",
+"name": "Orbiting sparkles",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/orbiting_sparkles_loop_sheet_2048.png",
+"meta": "pickup-glows-and-shines/orbiting_sparkles_loop.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400
+},
+{
+"id": "pickup_glow_loop",
+"name": "Pickup glow",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/pickup_glow_loop_sheet_2048.png",
+"meta": "pickup-glows-and-shines/pickup_glow_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "rarity_glow_legendary_loop",
+"name": "Rarity glow legendary",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/rarity_glow_legendary_loop_sheet_2048.png",
+"meta": "pickup-glows-and-shines/rarity_glow_legendary_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "rarity_glow_rare_loop",
+"name": "Rarity glow rare",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/rarity_glow_rare_loop_sheet_2048.png",
+"meta": "pickup-glows-and-shines/rarity_glow_rare_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "star_glint",
+"name": "Star glint",
+"cat": "💎 Objets qui brillent, butin",
+"file": "pickup-glows-and-shines/star_glint_sheet_2048.png",
+"meta": "pickup-glows-and-shines/star_glint.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+}
+},
+{
+"id": "anger_vein_pop",
+"name": "Anger vein pop",
+"cat": "🎨 Style dessin animé",
+"file": "cartoon-fx/anger_vein_pop_sheet_2048.png",
+"meta": "cartoon-fx/anger_vein_pop.json",
+"size": 1.5
+},
+{
+"id": "brawl_cloud_loop",
+"name": "Brawl cloud",
+"cat": "🎨 Style dessin animé",
+"file": "cartoon-fx/brawl_cloud_loop_sheet_2048.png",
+"meta": "cartoon-fx/brawl_cloud_loop.json",
+"size": 1.5
+},
+{
+"id": "sweat_drops",
+"name": "Sweat drops",
+"cat": "🎨 Style dessin animé",
+"file": "cartoon-fx/sweat_drops_sheet_2048.png",
+"meta": "cartoon-fx/sweat_drops.json",
+"size": 1.5
+},
+{
+"id": "toon_impact_burst",
+"name": "Toon impact burst",
+"cat": "🎨 Style dessin animé",
+"file": "cartoon-fx/toon_impact_burst_sheet_2048.png",
+"meta": "cartoon-fx/toon_impact_burst.json",
+"size": 1.5
+},
+{
+"id": "toon_motion_lines",
+"name": "Toon motion lines",
+"cat": "🎨 Style dessin animé",
+"file": "cartoon-fx/toon_motion_lines_sheet_2048.png",
+"meta": "cartoon-fx/toon_motion_lines.json",
+"size": 1.5
+},
+{
+"id": "toon_sparkle_pop",
+"name": "Toon sparkle pop",
+"cat": "🎨 Style dessin animé",
+"file": "cartoon-fx/toon_sparkle_pop_sheet_2048.png",
+"meta": "cartoon-fx/toon_sparkle_pop.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400
+},
+{
+"id": "toon_speed_puffs",
+"name": "Toon speed puffs",
+"cat": "🎨 Style dessin animé",
+"file": "cartoon-fx/toon_speed_puffs_sheet_2048.png",
+"meta": "cartoon-fx/toon_speed_puffs.json",
+"size": 1.5
+},
+{
+"id": "toon_water_splash",
+"name": "Toon water splash",
+"cat": "🎨 Style dessin animé",
+"file": "cartoon-fx/toon_water_splash_sheet_2048.png",
+"meta": "cartoon-fx/toon_water_splash.json",
+"size": 1.5
+},
+{
+"id": "pixel_coin_spin_loop",
+"name": "Pixel coin spin",
+"cat": "👾 Pixel art",
+"file": "pixel-art-fx/pixel_coin_spin_loop_sheet_2048.png",
+"meta": "pixel-art-fx/pixel_coin_spin_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ffd84a",
+"dim": 2,
+"anim": "pulse",
+"intensity": 0.6
+},
+"pixel": true
+},
+{
+"id": "pixel_explosion",
+"name": "Pixel explosion",
+"cat": "👾 Pixel art",
+"file": "pixel-art-fx/pixel_explosion_sheet_2048.png",
+"meta": "pixel-art-fx/pixel_explosion.json",
+"size": 2,
+"light": {
+"color": "#ffb050",
+"dim": 5,
+"anim": "clignote",
+"intensity": 0.9
+},
+"temp": 300,
+"pixel": true
+},
+{
+"id": "pixel_fire_loop",
+"name": "Pixel fire",
+"cat": "👾 Pixel art",
+"file": "pixel-art-fx/pixel_fire_loop_sheet_2048.png",
+"meta": "pixel-art-fx/pixel_fire_loop.json",
+"size": 1.5,
+"light": {
+"color": "#ff9a3c",
+"dim": 4,
+"anim": "flamme",
+"intensity": 0.8
+},
+"temp": 500,
+"pixel": true
+},
+{
+"id": "pixel_heal_loop",
+"name": "Pixel heal",
+"cat": "👾 Pixel art",
+"file": "pixel-art-fx/pixel_heal_loop_sheet_2048.png",
+"meta": "pixel-art-fx/pixel_heal_loop.json",
+"size": 2,
+"light": {
+"color": "#8dffb0",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.7
+},
+"pixel": true
+},
+{
+"id": "pixel_hit_spark",
+"name": "Pixel hit spark",
+"cat": "👾 Pixel art",
+"file": "pixel-art-fx/pixel_hit_spark_sheet_2048.png",
+"meta": "pixel-art-fx/pixel_hit_spark.json",
+"size": 2,
+"light": {
+"color": "#ffc864",
+"dim": 2.5,
+"anim": "vacillement",
+"intensity": 0.7
+},
+"temp": 400,
+"pixel": true
+},
+{
+"id": "pixel_lightning",
+"name": "Pixel lightning",
+"cat": "👾 Pixel art",
+"file": "pixel-art-fx/pixel_lightning_sheet_2048.png",
+"meta": "pixel-art-fx/pixel_lightning.json",
+"size": 4,
+"light": {
+"color": "#dff4ff",
+"dim": 12,
+"anim": "vacillement",
+"intensity": 1
+},
+"temp": 200,
+"pixel": true
+},
+{
+"id": "pixel_magic_sparkle",
+"name": "Pixel magic sparkle",
+"cat": "👾 Pixel art",
+"file": "pixel-art-fx/pixel_magic_sparkle_sheet_2048.png",
+"meta": "pixel-art-fx/pixel_magic_sparkle.json",
+"size": 1.5,
+"light": {
+"color": "#b388ff",
+"dim": 4,
+"anim": "pulse",
+"intensity": 0.8
+},
+"pixel": true
+},
+{
+"id": "pixel_smoke_puff",
+"name": "Pixel smoke puff",
+"cat": "👾 Pixel art",
+"file": "pixel-art-fx/pixel_smoke_puff_sheet_2048.png",
+"meta": "pixel-art-fx/pixel_smoke_puff.json",
+"size": 1.5,
+"pixel": true
+},
+{
+"id": "countdown_ring",
+"name": "Countdown ring",
+"cat": "🎯 Marqueurs et interface",
+"file": "ui-and-reward-fx/countdown_ring_sheet_2048.png",
+"meta": "ui-and-reward-fx/countdown_ring.json",
+"size": 1.5
+},
+{
+"id": "frame_glow_loop",
+"name": "Frame glow",
+"cat": "🎯 Marqueurs et interface",
+"file": "ui-and-reward-fx/frame_glow_loop_sheet_2048.png",
+"meta": "ui-and-reward-fx/frame_glow_loop.json",
+"size": 1.5
+},
+{
+"id": "level_up_burst",
+"name": "Level up burst",
+"cat": "🎯 Marqueurs et interface",
+"file": "ui-and-reward-fx/level_up_burst_sheet_2048.png",
+"meta": "ui-and-reward-fx/level_up_burst.json",
+"size": 1.5
+},
+{
+"id": "loading_ring_loop",
+"name": "Loading ring",
+"cat": "🎯 Marqueurs et interface",
+"file": "ui-and-reward-fx/loading_ring_loop_sheet_2048.png",
+"meta": "ui-and-reward-fx/loading_ring_loop.json",
+"size": 1.5
+},
+{
+"id": "notification_pulse_loop",
+"name": "Notification pulse",
+"cat": "🎯 Marqueurs et interface",
+"file": "ui-and-reward-fx/notification_pulse_loop_sheet_2048.png",
+"meta": "ui-and-reward-fx/notification_pulse_loop.json",
+"size": 1.5
+},
+{
+"id": "selection_ring_loop",
+"name": "Selection ring",
+"cat": "🎯 Marqueurs et interface",
+"file": "ui-and-reward-fx/selection_ring_loop_sheet_2048.png",
+"meta": "ui-and-reward-fx/selection_ring_loop.json",
+"size": 1.5
+},
+{
+"id": "star_rating_pop",
+"name": "Star rating pop",
+"cat": "🎯 Marqueurs et interface",
+"file": "ui-and-reward-fx/star_rating_pop_sheet_2048.png",
+"meta": "ui-and-reward-fx/star_rating_pop.json",
+"size": 1.5
+},
+{
+"id": "xp_orbs_collect",
+"name": "Xp orbs collect",
+"cat": "🎯 Marqueurs et interface",
+"file": "ui-and-reward-fx/xp_orbs_collect_sheet_2048.png",
+"meta": "ui-and-reward-fx/xp_orbs_collect.json",
+"size": 1.5
+},
+{
+"id": "damage_vignette",
+"name": "Damage vignette",
+"cat": "🖼 Filtres plein écran",
+"file": "screen-overlays/damage_vignette_sheet_2048.png",
+"meta": "screen-overlays/damage_vignette.json",
+"size": 12,
+"overlay": true
+},
+{
+"id": "flashbang_whiteout",
+"name": "Flashbang whiteout",
+"cat": "🖼 Filtres plein écran",
+"file": "screen-overlays/flashbang_whiteout_sheet_2048.png",
+"meta": "screen-overlays/flashbang_whiteout.json",
+"size": 12,
+"overlay": true
+},
+{
+"id": "frozen_screen_edges",
+"name": "Frozen screen edges",
+"cat": "🖼 Filtres plein écran",
+"file": "screen-overlays/frozen_screen_edges_sheet_2048.png",
+"meta": "screen-overlays/frozen_screen_edges.json",
+"size": 2,
+"light": {
+"color": "#9fe6ff",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.6
+},
+"temp": -15,
+"overlay": true
+},
+{
+"id": "low_health_pulse_loop",
+"name": "Low health pulse",
+"cat": "🖼 Filtres plein écran",
+"file": "screen-overlays/low_health_pulse_loop_sheet_2048.png",
+"meta": "screen-overlays/low_health_pulse_loop.json",
+"size": 2,
+"light": {
+"color": "#8dffb0",
+"dim": 3,
+"anim": "pulse",
+"intensity": 0.7
+},
+"overlay": true
+},
+{
+"id": "night_vision_loop",
+"name": "Night vision",
+"cat": "🖼 Filtres plein écran",
+"file": "screen-overlays/night_vision_loop_sheet_2048.png",
+"meta": "screen-overlays/night_vision_loop.json",
+"size": 12,
+"overlay": true
+},
+{
+"id": "poison_vignette_loop",
+"name": "Poison vignette",
+"cat": "🖼 Filtres plein écran",
+"file": "screen-overlays/poison_vignette_loop_sheet_2048.png",
+"meta": "screen-overlays/poison_vignette_loop.json",
+"size": 2,
+"light": {
+"color": "#9cff3a",
+"dim": 2.5,
+"anim": "pulse",
+"intensity": 0.55
+},
+"overlay": true
+},
+{
+"id": "speed_vignette_loop",
+"name": "Speed vignette",
+"cat": "🖼 Filtres plein écran",
+"file": "screen-overlays/speed_vignette_loop_sheet_2048.png",
+"meta": "screen-overlays/speed_vignette_loop.json",
+"size": 12,
+"overlay": true
+},
+{
+"id": "underwater_caustics_loop",
+"name": "Underwater caustics",
+"cat": "🖼 Filtres plein écran",
+"file": "screen-overlays/underwater_caustics_loop_sheet_2048.png",
+"meta": "screen-overlays/underwater_caustics_loop.json",
+"size": 12,
+"overlay": true
+}
+]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "muzzle_flash_sniper",
+ "title": "Sniper Shot with Muzzle Brake",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a long thin flash with side jets from a muzzle brake, then two side puffs of smoke.",
+ "sheets": {
+  "2048": "muzzle_flash_sniper_sheet_2048.png",
+  "1024": "muzzle_flash_sniper_sheet_1024.png",
+  "512": "muzzle_flash_sniper_sheet_512.png"
+ }
+}

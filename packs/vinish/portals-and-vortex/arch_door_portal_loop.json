@@ -1,0 +1,18 @@
+{
+ "id": "arch_door_portal_loop",
+ "title": "Arched Door Portal Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a doorway-shaped portal with a round top, filled with swirling teal light and framed by a bright edge, standing on the ground.",
+ "sheets": {
+  "2048": "arch_door_portal_loop_sheet_2048.png",
+  "1024": "arch_door_portal_loop_sheet_1024.png",
+  "512": "arch_door_portal_loop_sheet_512.png"
+ }
+}

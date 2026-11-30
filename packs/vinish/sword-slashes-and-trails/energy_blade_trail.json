@@ -1,0 +1,18 @@
+{
+ "id": "energy_blade_trail",
+ "title": "Energy Blade Double Swipe",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: two quick green energy swipes, the second one back across the first.",
+ "sheets": {
+  "2048": "energy_blade_trail_sheet_2048.png",
+  "1024": "energy_blade_trail_sheet_1024.png",
+  "512": "energy_blade_trail_sheet_512.png"
+ }
+}

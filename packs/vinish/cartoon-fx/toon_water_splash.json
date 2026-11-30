@@ -1,0 +1,18 @@
+{
+ "id": "toon_water_splash",
+ "title": "Toon Water Splash",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot, side view: a cartoon splash: a flat blue crown with white highlights and outlined round drops jumps up and falls back.",
+ "sheets": {
+  "2048": "toon_water_splash_sheet_2048.png",
+  "1024": "toon_water_splash_sheet_1024.png",
+  "512": "toon_water_splash_sheet_512.png"
+ }
+}

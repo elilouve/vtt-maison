@@ -1,0 +1,18 @@
+{
+ "id": "whip_crack",
+ "title": "Whip Crack",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a thin whip line lashes out to the right in a travelling wave and snaps with a sharp flash at the tip.",
+ "sheets": {
+  "2048": "whip_crack_sheet_2048.png",
+  "1024": "whip_crack_sheet_1024.png",
+  "512": "whip_crack_sheet_512.png"
+ }
+}

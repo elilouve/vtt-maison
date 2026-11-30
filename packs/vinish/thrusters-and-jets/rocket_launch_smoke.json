@@ -1,0 +1,18 @@
+{
+ "id": "rocket_launch_smoke",
+ "title": "Rocket Launch Smoke",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: lift-off: a column of flame hits the pad and huge clouds of white smoke billow out to both sides and rise.",
+ "sheets": {
+  "2048": "rocket_launch_smoke_sheet_2048.png",
+  "1024": "rocket_launch_smoke_sheet_1024.png",
+  "512": "rocket_launch_smoke_sheet_512.png"
+ }
+}

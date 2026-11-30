@@ -1,0 +1,18 @@
+{
+ "id": "icicle_drop",
+ "title": "Icicle Drop and Shatter",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: an icicle snaps from the top, falls and shatters on the ground into tumbling shards and a puff of frost.",
+ "sheets": {
+  "2048": "icicle_drop_sheet_2048.png",
+  "1024": "icicle_drop_sheet_1024.png",
+  "512": "icicle_drop_sheet_512.png"
+ }
+}

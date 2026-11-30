@@ -1,0 +1,18 @@
+{
+ "id": "frame_glow_loop",
+ "title": "Glowing Card Frame Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a glowing rounded frame for a card or button, with a bright spark of light running round its border.",
+ "sheets": {
+  "2048": "frame_glow_loop_sheet_2048.png",
+  "1024": "frame_glow_loop_sheet_1024.png",
+  "512": "frame_glow_loop_sheet_512.png"
+ }
+}

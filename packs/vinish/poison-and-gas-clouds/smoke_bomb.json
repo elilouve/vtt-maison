@@ -1,0 +1,18 @@
+{
+ "id": "smoke_bomb",
+ "title": "Smoke Bomb",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a pop and a thick cloud of purple smoke that swells fast, hangs and thins out.",
+ "sheets": {
+  "2048": "smoke_bomb_sheet_2048.png",
+  "1024": "smoke_bomb_sheet_1024.png",
+  "512": "smoke_bomb_sheet_512.png"
+ }
+}

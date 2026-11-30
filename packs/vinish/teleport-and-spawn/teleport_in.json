@@ -1,0 +1,18 @@
+{
+ "id": "teleport_in",
+ "title": "Teleport In Beam",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a beam of light drops onto the ground, swells where a character appears, then thins away with sparkles.",
+ "sheets": {
+  "2048": "teleport_in_sheet_2048.png",
+  "1024": "teleport_in_sheet_1024.png",
+  "512": "teleport_in_sheet_512.png"
+ }
+}

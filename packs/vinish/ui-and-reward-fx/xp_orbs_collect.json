@@ -1,0 +1,18 @@
+{
+ "id": "xp_orbs_collect",
+ "title": "XP Orbs Collect",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: glowing green XP orbs scattered around swirl inward on curving paths and are absorbed into the centre with a flash.",
+ "sheets": {
+  "2048": "xp_orbs_collect_sheet_2048.png",
+  "1024": "xp_orbs_collect_sheet_1024.png",
+  "512": "xp_orbs_collect_sheet_512.png"
+ }
+}

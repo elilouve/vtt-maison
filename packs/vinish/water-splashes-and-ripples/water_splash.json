@@ -1,0 +1,18 @@
+{
+ "id": "water_splash",
+ "title": "Water Splash",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: something drops into water: a crown of water rises, throws droplets and falls back.",
+ "sheets": {
+  "2048": "water_splash_sheet_2048.png",
+  "1024": "water_splash_sheet_1024.png",
+  "512": "water_splash_sheet_512.png"
+ }
+}

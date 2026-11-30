@@ -1,0 +1,18 @@
+{
+ "id": "bubble_pop",
+ "title": "Bubble Pop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a soft bubble wobbles, pops with a flash and breaks into a ring of droplets and sparkles.",
+ "sheets": {
+  "2048": "bubble_pop_sheet_2048.png",
+  "1024": "bubble_pop_sheet_1024.png",
+  "512": "bubble_pop_sheet_512.png"
+ }
+}

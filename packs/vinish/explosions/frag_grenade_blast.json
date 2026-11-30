@@ -1,0 +1,18 @@
+{
+ "id": "frag_grenade_blast",
+ "title": "Frag Grenade Blast",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a grenade on the ground: a sharp flash, a quick fireball, shrapnel streaks, flying dirt and a low dust ring.",
+ "sheets": {
+  "2048": "frag_grenade_blast_sheet_2048.png",
+  "1024": "frag_grenade_blast_sheet_1024.png",
+  "512": "frag_grenade_blast_sheet_512.png"
+ }
+}

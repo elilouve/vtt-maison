@@ -1,0 +1,18 @@
+{
+ "id": "orbiting_sparkles_loop",
+ "title": "Orbiting Sparkles Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: glowing motes circling an item on a tilted orbit, passing behind and in front.",
+ "sheets": {
+  "2048": "orbiting_sparkles_loop_sheet_2048.png",
+  "1024": "orbiting_sparkles_loop_sheet_1024.png",
+  "512": "orbiting_sparkles_loop_sheet_512.png"
+ }
+}

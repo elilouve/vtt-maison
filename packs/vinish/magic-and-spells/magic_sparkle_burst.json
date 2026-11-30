@@ -1,0 +1,18 @@
+{
+ "id": "magic_sparkle_burst",
+ "title": "Magic Sparkle Burst",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a pop of twinkling star sparkles that drift out and fade, for pickups and spells.",
+ "sheets": {
+  "2048": "magic_sparkle_burst_sheet_2048.png",
+  "1024": "magic_sparkle_burst_sheet_1024.png",
+  "512": "magic_sparkle_burst_sheet_512.png"
+ }
+}

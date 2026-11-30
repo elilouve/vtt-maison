@@ -1,0 +1,18 @@
+{
+ "id": "ember_drift_loop",
+ "title": "Drifting Embers Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: glowing embers drifting up and fading, to lay over a fire or a burning scene.",
+ "sheets": {
+  "2048": "ember_drift_loop_sheet_2048.png",
+  "1024": "ember_drift_loop_sheet_1024.png",
+  "512": "ember_drift_loop_sheet_512.png"
+ }
+}

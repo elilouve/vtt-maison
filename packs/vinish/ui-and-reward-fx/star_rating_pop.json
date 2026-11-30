@@ -1,0 +1,18 @@
+{
+ "id": "star_rating_pop",
+ "title": "Three-Star Rating Pop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: three gold stars pop in one after another on an arc, each with a bounce and a little sparkle, like a level score.",
+ "sheets": {
+  "2048": "star_rating_pop_sheet_2048.png",
+  "1024": "star_rating_pop_sheet_1024.png",
+  "512": "star_rating_pop_sheet_512.png"
+ }
+}

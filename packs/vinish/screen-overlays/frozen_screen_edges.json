@@ -1,0 +1,19 @@
+{
+ "id": "frozen_screen_edges",
+ "title": "Frozen Screen Edges",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "screen_overlay": true,
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot full-screen overlay: frost creeps in from the screen edges with feathery ice crystals and stays at the end. Play it backwards to thaw.",
+ "sheets": {
+  "2048": "frozen_screen_edges_sheet_2048.png",
+  "1024": "frozen_screen_edges_sheet_1024.png",
+  "512": "frozen_screen_edges_sheet_512.png"
+ }
+}

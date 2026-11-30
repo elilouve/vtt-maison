@@ -1,0 +1,18 @@
+{
+ "id": "cartoon_poof",
+ "title": "Cartoon Spawn Poof",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a round, toon-shaded puff of white cloud bursts out and pops away, for spawns and disappearing.",
+ "sheets": {
+  "2048": "cartoon_poof_sheet_2048.png",
+  "1024": "cartoon_poof_sheet_1024.png",
+  "512": "cartoon_poof_sheet_512.png"
+ }
+}

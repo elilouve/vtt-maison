@@ -1,0 +1,18 @@
+{
+ "id": "grass_rustle",
+ "title": "Grass Rustle",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot, side view: a step through long grass flicks up cut blades, leaf bits and a little seed dust that flutter back down.",
+ "sheets": {
+  "2048": "grass_rustle_sheet_2048.png",
+  "1024": "grass_rustle_sheet_1024.png",
+  "512": "grass_rustle_sheet_512.png"
+ }
+}

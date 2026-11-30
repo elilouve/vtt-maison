@@ -1,0 +1,18 @@
+{
+ "id": "combo_hit_burst",
+ "title": "Three-Hit Combo",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: three quick hits land in a row at slightly different spots, the last one biggest, for combo attacks.",
+ "sheets": {
+  "2048": "combo_hit_burst_sheet_2048.png",
+  "1024": "combo_hit_burst_sheet_1024.png",
+  "512": "combo_hit_burst_sheet_512.png"
+ }
+}

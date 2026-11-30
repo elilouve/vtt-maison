@@ -1,0 +1,18 @@
+{
+ "id": "toon_speed_puffs",
+ "title": "Toon Dash Puffs",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot, side view: a cartoon dash start: round white puffs pop out behind the feet (left), shrink and vanish in a row.",
+ "sheets": {
+  "2048": "toon_speed_puffs_sheet_2048.png",
+  "1024": "toon_speed_puffs_sheet_1024.png",
+  "512": "toon_speed_puffs_sheet_512.png"
+ }
+}

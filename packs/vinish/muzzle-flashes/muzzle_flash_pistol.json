@@ -1,0 +1,18 @@
+{
+ "id": "muzzle_flash_pistol",
+ "title": "Pistol Shot with Smoke",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a short pistol flash, then a wisp of smoke that curls up and away.",
+ "sheets": {
+  "2048": "muzzle_flash_pistol_sheet_2048.png",
+  "1024": "muzzle_flash_pistol_sheet_1024.png",
+  "512": "muzzle_flash_pistol_sheet_512.png"
+ }
+}

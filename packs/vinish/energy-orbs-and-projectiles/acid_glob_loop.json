@@ -1,0 +1,18 @@
+{
+ "id": "acid_glob_loop",
+ "title": "Acid Glob Projectile Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a wobbling glob of green acid flying right, dripping and trailing gas.",
+ "sheets": {
+  "2048": "acid_glob_loop_sheet_2048.png",
+  "1024": "acid_glob_loop_sheet_1024.png",
+  "512": "acid_glob_loop_sheet_512.png"
+ }
+}

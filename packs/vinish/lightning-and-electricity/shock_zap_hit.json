@@ -1,0 +1,18 @@
+{
+ "id": "shock_zap_hit",
+ "title": "Electric Shock Hit",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a jagged electric burst with short arcs firing outward, for shock hits and stuns.",
+ "sheets": {
+  "2048": "shock_zap_hit_sheet_2048.png",
+  "1024": "shock_zap_hit_sheet_1024.png",
+  "512": "shock_zap_hit_sheet_512.png"
+ }
+}

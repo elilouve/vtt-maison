@@ -1,0 +1,18 @@
+{
+ "id": "axe_chop",
+ "title": "Heavy Axe Chop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a thick downward arc for a heavy two-handed weapon, ending in a ground impact with sparks and a dust line.",
+ "sheets": {
+  "2048": "axe_chop_sheet_2048.png",
+  "1024": "axe_chop_sheet_1024.png",
+  "512": "axe_chop_sheet_512.png"
+ }
+}

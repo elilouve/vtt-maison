@@ -1,0 +1,18 @@
+{
+ "id": "pixel_magic_sparkle",
+ "title": "Pixel Magic Sparkle Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop, 32 x 32 pixel art: pixel sparkles in purple and cyan blinking on and off around an item, each growing to a plus and shrinking.",
+ "sheets": {
+  "2048": "pixel_magic_sparkle_sheet_2048.png",
+  "1024": "pixel_magic_sparkle_sheet_1024.png",
+  "512": "pixel_magic_sparkle_sheet_512.png"
+ }
+}

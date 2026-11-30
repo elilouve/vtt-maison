@@ -1,0 +1,18 @@
+{
+ "id": "gas_leak_jet_loop",
+ "title": "Gas Leak Jet Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: pale gas hissing out of a pipe to the right and spreading.",
+ "sheets": {
+  "2048": "gas_leak_jet_loop_sheet_2048.png",
+  "1024": "gas_leak_jet_loop_sheet_1024.png",
+  "512": "gas_leak_jet_loop_sheet_512.png"
+ }
+}

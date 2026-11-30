@@ -1,0 +1,18 @@
+{
+ "id": "bubble_shield_loop",
+ "title": "Bubble Shield Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a round energy shield with a bright rim and a shimmering hexagon pattern.",
+ "sheets": {
+  "2048": "bubble_shield_loop_sheet_2048.png",
+  "1024": "bubble_shield_loop_sheet_1024.png",
+  "512": "bubble_shield_loop_sheet_512.png"
+ }
+}

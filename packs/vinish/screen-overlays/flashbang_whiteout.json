@@ -1,0 +1,19 @@
+{
+ "id": "flashbang_whiteout",
+ "title": "Flashbang Whiteout",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "screen_overlay": true,
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot full-screen overlay: a blinding white flash covers the whole view, then clears from the edges in, leaving a fading glow in the middle.",
+ "sheets": {
+  "2048": "flashbang_whiteout_sheet_2048.png",
+  "1024": "flashbang_whiteout_sheet_1024.png",
+  "512": "flashbang_whiteout_sheet_512.png"
+ }
+}

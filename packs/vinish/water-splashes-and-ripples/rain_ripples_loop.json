@@ -1,0 +1,18 @@
+{
+ "id": "rain_ripples_loop",
+ "title": "Rain Ripples Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop, seen from above: raindrops landing on a puddle, many small rings appearing and fading.",
+ "sheets": {
+  "2048": "rain_ripples_loop_sheet_2048.png",
+  "1024": "rain_ripples_loop_sheet_1024.png",
+  "512": "rain_ripples_loop_sheet_512.png"
+ }
+}

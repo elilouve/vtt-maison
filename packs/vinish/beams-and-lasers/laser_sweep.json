@@ -1,0 +1,18 @@
+{
+ "id": "laser_sweep",
+ "title": "Sweeping Laser",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a laser fires from the left and sweeps down across the frame, then cuts out.",
+ "sheets": {
+  "2048": "laser_sweep_sheet_2048.png",
+  "1024": "laser_sweep_sheet_1024.png",
+  "512": "laser_sweep_sheet_512.png"
+ }
+}

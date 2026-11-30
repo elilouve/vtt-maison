@@ -1,0 +1,18 @@
+{
+ "id": "electric_ground_ring_loop",
+ "title": "Electric Ground Ring Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a ring of electricity on the ground with arcs jumping up and around it, for traps and zones.",
+ "sheets": {
+  "2048": "electric_ground_ring_loop_sheet_2048.png",
+  "1024": "electric_ground_ring_loop_sheet_1024.png",
+  "512": "electric_ground_ring_loop_sheet_512.png"
+ }
+}

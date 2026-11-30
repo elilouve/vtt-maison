@@ -1,0 +1,19 @@
+{
+ "id": "speed_vignette_loop",
+ "title": "Speed Tunnel Vignette Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "screen_overlay": true,
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless full-screen overlay: the screen edges darken into a tunnel with pale streaks rushing outward, for sprinting, boosts and dives.",
+ "sheets": {
+  "2048": "speed_vignette_loop_sheet_2048.png",
+  "1024": "speed_vignette_loop_sheet_1024.png",
+  "512": "speed_vignette_loop_sheet_512.png"
+ }
+}

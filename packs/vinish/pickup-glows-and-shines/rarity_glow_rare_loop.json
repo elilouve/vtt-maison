@@ -1,0 +1,18 @@
+{
+ "id": "rarity_glow_rare_loop",
+ "title": "Rare Item Glow Loop (Blue)",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a cool blue glow with soft rays, a ground ring and a few sparkles, to mark a rare item.",
+ "sheets": {
+  "2048": "rarity_glow_rare_loop_sheet_2048.png",
+  "1024": "rarity_glow_rare_loop_sheet_1024.png",
+  "512": "rarity_glow_rare_loop_sheet_512.png"
+ }
+}

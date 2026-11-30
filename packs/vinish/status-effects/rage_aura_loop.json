@@ -1,0 +1,18 @@
+{
+ "id": "rage_aura_loop",
+ "title": "Rage Aura Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a red aura of rising energy flames hugging an enraged character, with a pulsing ground ring.",
+ "sheets": {
+  "2048": "rage_aura_loop_sheet_2048.png",
+  "1024": "rage_aura_loop_sheet_1024.png",
+  "512": "rage_aura_loop_sheet_512.png"
+ }
+}

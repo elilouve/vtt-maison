@@ -1,0 +1,18 @@
+{
+ "id": "wormhole_loop",
+ "title": "Wormhole Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a tunnel of glowing rings shrinking into a bright centre, swirling blue on the outside and orange in the throat.",
+ "sheets": {
+  "2048": "wormhole_loop_sheet_2048.png",
+  "1024": "wormhole_loop_sheet_1024.png",
+  "512": "wormhole_loop_sheet_512.png"
+ }
+}

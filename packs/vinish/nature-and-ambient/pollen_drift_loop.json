@@ -1,0 +1,18 @@
+{
+ "id": "pollen_drift_loop",
+ "title": "Pollen Drift Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: soft golden pollen specks drifting slowly sideways and bobbing in warm air.",
+ "sheets": {
+  "2048": "pollen_drift_loop_sheet_2048.png",
+  "1024": "pollen_drift_loop_sheet_1024.png",
+  "512": "pollen_drift_loop_sheet_512.png"
+ }
+}

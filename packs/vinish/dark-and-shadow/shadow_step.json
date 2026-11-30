@@ -1,0 +1,18 @@
+{
+ "id": "shadow_step",
+ "title": "Shadow Step",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a character vanishes in shadow: a burst of black smoke swirls in on itself with violet sparks, then thins away to nothing.",
+ "sheets": {
+  "2048": "shadow_step_sheet_2048.png",
+  "1024": "shadow_step_sheet_1024.png",
+  "512": "shadow_step_sheet_512.png"
+ }
+}

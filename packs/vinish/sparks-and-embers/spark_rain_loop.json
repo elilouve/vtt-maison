@@ -1,0 +1,18 @@
+{
+ "id": "spark_rain_loop",
+ "title": "Falling Spark Rain Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: sparks dropping from welding work high above, falling and bouncing across the frame.",
+ "sheets": {
+  "2048": "spark_rain_loop_sheet_2048.png",
+  "1024": "spark_rain_loop_sheet_1024.png",
+  "512": "spark_rain_loop_sheet_512.png"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "mud_splat",
+ "title": "Mud Splat",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot, side view: a heavy step in mud: wet brown blobs fly out and up with glossy highlights and splat back down to the ground.",
+ "sheets": {
+  "2048": "mud_splat_sheet_2048.png",
+  "1024": "mud_splat_sheet_1024.png",
+  "512": "mud_splat_sheet_512.png"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "low_health_pulse_loop",
+ "title": "Low Health Pulse Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "screen_overlay": true,
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless full-screen overlay: a dark red vignette that throbs with a double heartbeat at the screen edges while health is low.",
+ "sheets": {
+  "2048": "low_health_pulse_loop_sheet_2048.png",
+  "1024": "low_health_pulse_loop_sheet_1024.png",
+  "512": "low_health_pulse_loop_sheet_512.png"
+ }
+}

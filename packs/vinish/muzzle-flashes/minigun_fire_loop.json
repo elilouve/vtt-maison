@@ -1,0 +1,18 @@
+{
+ "id": "minigun_fire_loop",
+ "title": "Minigun Fire Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: very fast fire, a new flash every 2 frames with tracer streaks and a hot haze at the barrels.",
+ "sheets": {
+  "2048": "minigun_fire_loop_sheet_2048.png",
+  "1024": "minigun_fire_loop_sheet_1024.png",
+  "512": "minigun_fire_loop_sheet_512.png"
+ }
+}

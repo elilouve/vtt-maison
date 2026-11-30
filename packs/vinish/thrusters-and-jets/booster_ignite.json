@@ -1,0 +1,18 @@
+{
+ "id": "booster_ignite",
+ "title": "Booster Ignition",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a booster coughs, sputters twice and roars into a full downward flame. Follow it with the Rocket Thrust Loop.",
+ "sheets": {
+  "2048": "booster_ignite_sheet_2048.png",
+  "1024": "booster_ignite_sheet_1024.png",
+  "512": "booster_ignite_sheet_512.png"
+ }
+}

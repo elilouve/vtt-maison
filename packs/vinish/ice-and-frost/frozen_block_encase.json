@@ -1,0 +1,18 @@
+{
+ "id": "frozen_block_encase",
+ "title": "Freeze Into Ice Block",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: ice creeps up from the ground and closes into a solid block with frosted edges and a glint, to freeze a target in place.",
+ "sheets": {
+  "2048": "frozen_block_encase_sheet_2048.png",
+  "1024": "frozen_block_encase_sheet_1024.png",
+  "512": "frozen_block_encase_sheet_512.png"
+ }
+}

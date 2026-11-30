@@ -1,0 +1,18 @@
+{
+ "id": "sniper_trail",
+ "title": "Sniper Shot Trail",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a long-range shot leaves a dead-straight bright line across the frame that turns into a thin smoke trail and slowly drifts apart.",
+ "sheets": {
+  "2048": "sniper_trail_sheet_2048.png",
+  "1024": "sniper_trail_sheet_1024.png",
+  "512": "sniper_trail_sheet_512.png"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "life_drain_beam_loop",
+ "title": "Life Drain Beam Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a writhing crimson stream pulled from the target on the right to the caster on the left, with motes of life flowing along it.",
+ "sheets": {
+  "2048": "life_drain_beam_loop_sheet_2048.png",
+  "1024": "life_drain_beam_loop_sheet_1024.png",
+  "512": "life_drain_beam_loop_sheet_512.png"
+ }
+}

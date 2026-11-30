@@ -1,0 +1,18 @@
+{
+ "id": "sci_fi_gate_loop",
+ "title": "Sci-Fi Ring Gate Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a round metal-free energy gate with a rippling green surface and a lit ring.",
+ "sheets": {
+  "2048": "sci_fi_gate_loop_sheet_2048.png",
+  "1024": "sci_fi_gate_loop_sheet_1024.png",
+  "512": "sci_fi_gate_loop_sheet_512.png"
+ }
+}

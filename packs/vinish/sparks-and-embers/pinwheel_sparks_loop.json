@@ -1,0 +1,18 @@
+{
+ "id": "pinwheel_sparks_loop",
+ "title": "Spinning Pinwheel Sparks Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a spinning firework wheel throwing three curling arms of sparks, in gold and pink.",
+ "sheets": {
+  "2048": "pinwheel_sparks_loop_sheet_2048.png",
+  "1024": "pinwheel_sparks_loop_sheet_1024.png",
+  "512": "pinwheel_sparks_loop_sheet_512.png"
+ }
+}

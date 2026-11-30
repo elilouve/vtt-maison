@@ -1,0 +1,18 @@
+{
+ "id": "toon_sparkle_pop",
+ "title": "Toon Sparkle Pop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a cute sparkle: flat four-point stars with dark outlines pop in round a shiny item, twinkle and shrink away.",
+ "sheets": {
+  "2048": "toon_sparkle_pop_sheet_2048.png",
+  "1024": "toon_sparkle_pop_sheet_1024.png",
+  "512": "toon_sparkle_pop_sheet_512.png"
+ }
+}

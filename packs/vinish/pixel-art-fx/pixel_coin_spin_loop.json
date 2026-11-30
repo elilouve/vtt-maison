@@ -1,0 +1,18 @@
+{
+ "id": "pixel_coin_spin_loop",
+ "title": "Pixel Coin Spin Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop, 32 x 32 pixel art: a gold coin spinning on the spot, turning edge-on and back, with a glint, twice per loop.",
+ "sheets": {
+  "2048": "pixel_coin_spin_loop_sheet_2048.png",
+  "1024": "pixel_coin_spin_loop_sheet_1024.png",
+  "512": "pixel_coin_spin_loop_sheet_512.png"
+ }
+}

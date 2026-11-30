@@ -1,0 +1,18 @@
+{
+ "id": "wraith_smoke_loop",
+ "title": "Wraith Smoke Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: dark, ragged smoke streaming up and trailing off in wisps, with a faint violet light inside, for ghosts and shadow creatures.",
+ "sheets": {
+  "2048": "wraith_smoke_loop_sheet_2048.png",
+  "1024": "wraith_smoke_loop_sheet_1024.png",
+  "512": "wraith_smoke_loop_sheet_512.png"
+ }
+}

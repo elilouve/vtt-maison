@@ -1,0 +1,18 @@
+{
+ "id": "rocket_exhaust_trail_loop",
+ "title": "Rocket Exhaust Trail Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: the hot flame of a rocket motor at the right and the long grey smoke trail it leaves behind, streaming left.",
+ "sheets": {
+  "2048": "rocket_exhaust_trail_loop_sheet_2048.png",
+  "1024": "rocket_exhaust_trail_loop_sheet_1024.png",
+  "512": "rocket_exhaust_trail_loop_sheet_512.png"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "muzzle_smoke_wisp",
+ "title": "Gun Smoke Wisp",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a thin wisp of gun smoke rising from a barrel, to play after any flash.",
+ "sheets": {
+  "2048": "muzzle_smoke_wisp_sheet_2048.png",
+  "1024": "muzzle_smoke_wisp_sheet_1024.png",
+  "512": "muzzle_smoke_wisp_sheet_512.png"
+ }
+}

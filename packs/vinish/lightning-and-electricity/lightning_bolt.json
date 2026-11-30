@@ -1,0 +1,18 @@
+{
+ "id": "lightning_bolt",
+ "title": "Lightning Strike",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a forked bolt strikes from the top to the ground, flashes twice and fades.",
+ "sheets": {
+  "2048": "lightning_bolt_sheet_2048.png",
+  "1024": "lightning_bolt_sheet_1024.png",
+  "512": "lightning_bolt_sheet_512.png"
+ }
+}

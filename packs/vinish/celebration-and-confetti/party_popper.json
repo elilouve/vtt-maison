@@ -1,0 +1,18 @@
+{
+ "id": "party_popper",
+ "title": "Party Popper",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a party popper in the bottom-left corner goes off: confetti and curly streamers shoot up and to the right, then drift down.",
+ "sheets": {
+  "2048": "party_popper_sheet_2048.png",
+  "1024": "party_popper_sheet_1024.png",
+  "512": "party_popper_sheet_512.png"
+ }
+}

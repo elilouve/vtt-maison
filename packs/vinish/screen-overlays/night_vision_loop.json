@@ -1,0 +1,19 @@
+{
+ "id": "night_vision_loop",
+ "title": "Night Vision Overlay Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "screen_overlay": true,
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless full-screen overlay: a night-vision goggle view: green tint, a dark round eyepiece edge, rolling scanlines and flickering grain.",
+ "sheets": {
+  "2048": "night_vision_loop_sheet_2048.png",
+  "1024": "night_vision_loop_sheet_1024.png",
+  "512": "night_vision_loop_sheet_512.png"
+ }
+}

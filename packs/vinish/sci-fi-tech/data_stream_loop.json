@@ -1,0 +1,18 @@
+{
+ "id": "data_stream_loop",
+ "title": "Data Stream Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: columns of glowing data blocks streaming down, each column at its own speed, with bright leading blocks. No text, only blocks.",
+ "sheets": {
+  "2048": "data_stream_loop_sheet_2048.png",
+  "1024": "data_stream_loop_sheet_1024.png",
+  "512": "data_stream_loop_sheet_512.png"
+ }
+}

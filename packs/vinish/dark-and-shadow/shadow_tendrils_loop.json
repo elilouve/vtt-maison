@@ -1,0 +1,18 @@
+{
+ "id": "shadow_tendrils_loop",
+ "title": "Shadow Tendrils Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: inky black tendrils writhing up out of a pool of shadow on the ground, with a faint violet edge glow.",
+ "sheets": {
+  "2048": "shadow_tendrils_loop_sheet_2048.png",
+  "1024": "shadow_tendrils_loop_sheet_1024.png",
+  "512": "shadow_tendrils_loop_sheet_512.png"
+ }
+}

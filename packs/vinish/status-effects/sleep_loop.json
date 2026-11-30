@@ -1,0 +1,18 @@
+{
+ "id": "sleep_loop",
+ "title": "Sleeping Z Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: three Z letters drifting up and growing from a sleeping character's head, one after another.",
+ "sheets": {
+  "2048": "sleep_loop_sheet_2048.png",
+  "1024": "sleep_loop_sheet_1024.png",
+  "512": "sleep_loop_sheet_512.png"
+ }
+}

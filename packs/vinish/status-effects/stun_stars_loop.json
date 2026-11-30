@@ -1,0 +1,18 @@
+{
+ "id": "stun_stars_loop",
+ "title": "Stunned Stars Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: five little yellow stars circling over a dazed character's head on a tilted ring.",
+ "sheets": {
+  "2048": "stun_stars_loop_sheet_2048.png",
+  "1024": "stun_stars_loop_sheet_1024.png",
+  "512": "stun_stars_loop_sheet_512.png"
+ }
+}

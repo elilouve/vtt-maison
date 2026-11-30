@@ -1,0 +1,18 @@
+{
+ "id": "item_shine_sweep",
+ "title": "Item Shine Sweep",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a bright diagonal shine sweeps across, with a glint where it passes the middle. Lay it over an icon or item.",
+ "sheets": {
+  "2048": "item_shine_sweep_sheet_2048.png",
+  "1024": "item_shine_sweep_sheet_1024.png",
+  "512": "item_shine_sweep_sheet_512.png"
+ }
+}

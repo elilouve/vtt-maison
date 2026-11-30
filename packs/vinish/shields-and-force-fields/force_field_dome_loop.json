@@ -1,0 +1,18 @@
+{
+ "id": "force_field_dome_loop",
+ "title": "Force Field Dome Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a half-sphere force field on the ground with a hex grid and a rising scan band.",
+ "sheets": {
+  "2048": "force_field_dome_loop_sheet_2048.png",
+  "1024": "force_field_dome_loop_sheet_1024.png",
+  "512": "force_field_dome_loop_sheet_512.png"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "cold_mist_loop",
+ "title": "Cold Mist Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: low icy vapour rolling slowly along the ground.",
+ "sheets": {
+  "2048": "cold_mist_loop_sheet_2048.png",
+  "1024": "cold_mist_loop_sheet_1024.png",
+  "512": "cold_mist_loop_sheet_512.png"
+ }
+}

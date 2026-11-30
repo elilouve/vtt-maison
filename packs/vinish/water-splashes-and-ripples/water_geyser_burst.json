@@ -1,0 +1,18 @@
+{
+ "id": "water_geyser_burst",
+ "title": "Water Geyser Burst",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a column of water bursts up, sprays at the top and rains back down.",
+ "sheets": {
+  "2048": "water_geyser_burst_sheet_2048.png",
+  "1024": "water_geyser_burst_sheet_1024.png",
+  "512": "water_geyser_burst_sheet_512.png"
+ }
+}

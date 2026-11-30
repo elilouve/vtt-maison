@@ -1,0 +1,18 @@
+{
+ "id": "curse_aura_loop",
+ "title": "Curse Aura Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a dark purple haze around a cursed character, with shadowy motes sinking down and a slow dark ring on the ground.",
+ "sheets": {
+  "2048": "curse_aura_loop_sheet_2048.png",
+  "1024": "curse_aura_loop_sheet_1024.png",
+  "512": "curse_aura_loop_sheet_512.png"
+ }
+}

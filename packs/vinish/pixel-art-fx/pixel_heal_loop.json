@@ -1,0 +1,18 @@
+{
+ "id": "pixel_heal_loop",
+ "title": "Pixel Heal Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop, 32 x 32 pixel art: green plus signs rising and fading from a healing character, over a pulsing green ring at the feet.",
+ "sheets": {
+  "2048": "pixel_heal_loop_sheet_2048.png",
+  "1024": "pixel_heal_loop_sheet_1024.png",
+  "512": "pixel_heal_loop_sheet_512.png"
+ }
+}

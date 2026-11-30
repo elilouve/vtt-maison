@@ -1,0 +1,18 @@
+{
+ "id": "firework_crossette",
+ "title": "Firework: Crossette",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a crossette firework: a ring of bright stars flies out, then each star splits into four that cross over each other.",
+ "sheets": {
+  "2048": "firework_crossette_sheet_2048.png",
+  "1024": "firework_crossette_sheet_1024.png",
+  "512": "firework_crossette_sheet_512.png"
+ }
+}

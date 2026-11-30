@@ -1,0 +1,18 @@
+{
+ "id": "toxic_goo_bubbles_loop",
+ "title": "Bubbling Toxic Goo Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a puddle of glowing green goo with bubbles swelling and popping.",
+ "sheets": {
+  "2048": "toxic_goo_bubbles_loop_sheet_2048.png",
+  "1024": "toxic_goo_bubbles_loop_sheet_1024.png",
+  "512": "toxic_goo_bubbles_loop_sheet_512.png"
+ }
+}

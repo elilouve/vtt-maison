@@ -1,0 +1,18 @@
+{
+ "id": "toon_motion_lines",
+ "title": "Toon Motion Lines",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot, side view: a cartoon whoosh: a few bold white motion lines with dark outlines streak in from the left behind a moving character and fade.",
+ "sheets": {
+  "2048": "toon_motion_lines_sheet_2048.png",
+  "1024": "toon_motion_lines_sheet_1024.png",
+  "512": "toon_motion_lines_sheet_512.png"
+ }
+}

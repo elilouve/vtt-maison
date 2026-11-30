@@ -1,0 +1,18 @@
+{
+ "id": "selection_ring_loop",
+ "title": "Unit Selection Ring Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a flat selection ring under a chosen unit: a dashed outer ring turning, a soft inner glow and four pulsing corner arrows.",
+ "sheets": {
+  "2048": "selection_ring_loop_sheet_2048.png",
+  "1024": "selection_ring_loop_sheet_1024.png",
+  "512": "selection_ring_loop_sheet_512.png"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "dark_nova",
+ "title": "Dark Nova",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: shadows rush inward to a point, then a black shockwave with a violet rim blasts outward and fades.",
+ "sheets": {
+  "2048": "dark_nova_sheet_2048.png",
+  "1024": "dark_nova_sheet_1024.png",
+  "512": "dark_nova_sheet_512.png"
+ }
+}

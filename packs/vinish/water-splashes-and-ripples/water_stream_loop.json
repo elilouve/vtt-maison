@@ -1,0 +1,18 @@
+{
+ "id": "water_stream_loop",
+ "title": "Water Stream Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a stream of water pouring in an arc, like a hose or a fountain spout.",
+ "sheets": {
+  "2048": "water_stream_loop_sheet_2048.png",
+  "1024": "water_stream_loop_sheet_1024.png",
+  "512": "water_stream_loop_sheet_512.png"
+ }
+}

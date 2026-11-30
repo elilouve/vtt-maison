@@ -1,0 +1,18 @@
+{
+ "id": "shield_up",
+ "title": "Shield Activate",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a shield switches on: a ring sweeps up from the ground and the bubble fills in behind it.",
+ "sheets": {
+  "2048": "shield_up_sheet_2048.png",
+  "1024": "shield_up_sheet_1024.png",
+  "512": "shield_up_sheet_512.png"
+ }
+}

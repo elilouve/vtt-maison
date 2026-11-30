@@ -1,0 +1,18 @@
+{
+ "id": "abyss_pool_loop",
+ "title": "Abyss Pool Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a flat pool of bottomless black on the ground, with violet light swirling inside it and motes rising from its rim.",
+ "sheets": {
+  "2048": "abyss_pool_loop_sheet_2048.png",
+  "1024": "abyss_pool_loop_sheet_1024.png",
+  "512": "abyss_pool_loop_sheet_512.png"
+ }
+}

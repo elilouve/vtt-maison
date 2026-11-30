@@ -1,0 +1,18 @@
+{
+ "id": "anger_vein_pop",
+ "title": "Anger Mark Pop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: the red cross-shaped anger mark of comics pops onto a character's head with a bounce, throbs twice and shrinks away.",
+ "sheets": {
+  "2048": "anger_vein_pop_sheet_2048.png",
+  "1024": "anger_vein_pop_sheet_1024.png",
+  "512": "anger_vein_pop_sheet_512.png"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "tesla_orb_loop",
+ "title": "Tesla Orb Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a glowing ball with arcs crawling out to random points around it.",
+ "sheets": {
+  "2048": "tesla_orb_loop_sheet_2048.png",
+  "1024": "tesla_orb_loop_sheet_1024.png",
+  "512": "tesla_orb_loop_sheet_512.png"
+ }
+}

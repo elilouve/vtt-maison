@@ -1,0 +1,18 @@
+{
+ "id": "puddle_step_splash",
+ "title": "Puddle Footstep Splash",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a foot lands in a puddle: a low ring splash, a few drops kicked up and a ripple spreading out.",
+ "sheets": {
+  "2048": "puddle_step_splash_sheet_2048.png",
+  "1024": "puddle_step_splash_sheet_1024.png",
+  "512": "puddle_step_splash_sheet_512.png"
+ }
+}

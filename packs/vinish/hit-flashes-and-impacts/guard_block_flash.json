@@ -1,0 +1,18 @@
+{
+ "id": "guard_block_flash",
+ "title": "Guard Block Flash",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: an attack hits a raised guard: a bright arc of light flares in front, with sparks glancing off to the sides.",
+ "sheets": {
+  "2048": "guard_block_flash_sheet_2048.png",
+  "1024": "guard_block_flash_sheet_1024.png",
+  "512": "guard_block_flash_sheet_512.png"
+ }
+}

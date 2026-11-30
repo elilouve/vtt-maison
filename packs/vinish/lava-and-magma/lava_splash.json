@@ -1,0 +1,18 @@
+{
+ "id": "lava_splash",
+ "title": "Lava Splash",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: something drops into lava: a glowing column jumps up, a crown of bright blobs is thrown out and they cool as they fall.",
+ "sheets": {
+  "2048": "lava_splash_sheet_2048.png",
+  "1024": "lava_splash_sheet_1024.png",
+  "512": "lava_splash_sheet_512.png"
+ }
+}

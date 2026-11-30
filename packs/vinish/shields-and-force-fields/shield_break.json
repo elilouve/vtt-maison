@@ -1,0 +1,18 @@
+{
+ "id": "shield_break",
+ "title": "Shield Break",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a bubble shield cracks, flashes and bursts into falling shards of light.",
+ "sheets": {
+  "2048": "shield_break_sheet_2048.png",
+  "1024": "shield_break_sheet_1024.png",
+  "512": "shield_break_sheet_512.png"
+ }
+}

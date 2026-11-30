@@ -1,0 +1,18 @@
+{
+ "id": "whirlpool_loop",
+ "title": "Whirlpool Vortex Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop, seen from above: water spiralling down into a dark centre.",
+ "sheets": {
+  "2048": "whirlpool_loop_sheet_2048.png",
+  "1024": "whirlpool_loop_sheet_1024.png",
+  "512": "whirlpool_loop_sheet_512.png"
+ }
+}

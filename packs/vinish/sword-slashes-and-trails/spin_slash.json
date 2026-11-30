@@ -1,0 +1,18 @@
+{
+ "id": "spin_slash",
+ "title": "Spin Attack Ring",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a full 360-degree swing leaving a ring of light round the attacker.",
+ "sheets": {
+  "2048": "spin_slash_sheet_2048.png",
+  "1024": "spin_slash_sheet_1024.png",
+  "512": "spin_slash_sheet_512.png"
+ }
+}

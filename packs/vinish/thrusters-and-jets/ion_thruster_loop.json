@@ -1,0 +1,18 @@
+{
+ "id": "ion_thruster_loop",
+ "title": "Ion Thruster Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop, side view: a soft blue ion exhaust glowing out to the left of a sci-fi engine, with rings of light drifting along it.",
+ "sheets": {
+  "2048": "ion_thruster_loop_sheet_2048.png",
+  "1024": "ion_thruster_loop_sheet_1024.png",
+  "512": "ion_thruster_loop_sheet_512.png"
+ }
+}

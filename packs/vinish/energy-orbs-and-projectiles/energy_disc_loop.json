@@ -1,0 +1,18 @@
+{
+ "id": "energy_disc_loop",
+ "title": "Spinning Energy Disc Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a flat disc of cyan energy with a bright rim and spinning blades, seen at a slight tilt, for thrown discs and saw blades.",
+ "sheets": {
+  "2048": "energy_disc_loop_sheet_2048.png",
+  "1024": "energy_disc_loop_sheet_1024.png",
+  "512": "energy_disc_loop_sheet_512.png"
+ }
+}

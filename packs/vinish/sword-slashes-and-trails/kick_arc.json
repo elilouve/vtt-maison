@@ -1,0 +1,18 @@
+{
+ "id": "kick_arc",
+ "title": "Kick Motion Arc",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a wide, low white arc with speed lines, for kicks, tail swipes and sweeps.",
+ "sheets": {
+  "2048": "kick_arc_sheet_2048.png",
+  "1024": "kick_arc_sheet_1024.png",
+  "512": "kick_arc_sheet_512.png"
+ }
+}

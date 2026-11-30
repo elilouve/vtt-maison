@@ -1,0 +1,18 @@
+{
+ "id": "spell_circle_loop",
+ "title": "Magic Spell Circle Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a glowing circle of rings, star points and runes-like marks turning slowly.",
+ "sheets": {
+  "2048": "spell_circle_loop_sheet_2048.png",
+  "1024": "spell_circle_loop_sheet_1024.png",
+  "512": "spell_circle_loop_sheet_512.png"
+ }
+}

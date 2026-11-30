@@ -1,0 +1,18 @@
+{
+ "id": "firework_burst",
+ "title": "Firework Burst",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a round firework shell bursting into two colours, then drooping and fading.",
+ "sheets": {
+  "2048": "firework_burst_sheet_2048.png",
+  "1024": "firework_burst_sheet_1024.png",
+  "512": "firework_burst_sheet_512.png"
+ }
+}

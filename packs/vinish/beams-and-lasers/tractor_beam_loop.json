@@ -1,0 +1,18 @@
+{
+ "id": "tractor_beam_loop",
+ "title": "Tractor Beam Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a cone of light shining down from the top with rings drifting up it, like a flying saucer beam.",
+ "sheets": {
+  "2048": "tractor_beam_loop_sheet_2048.png",
+  "1024": "tractor_beam_loop_sheet_1024.png",
+  "512": "tractor_beam_loop_sheet_512.png"
+ }
+}

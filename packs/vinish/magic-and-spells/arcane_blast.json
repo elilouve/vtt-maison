@@ -1,0 +1,18 @@
+{
+ "id": "arcane_blast",
+ "title": "Arcane Blast",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a violet blast with a flashing spell ring and shock wave.",
+ "sheets": {
+  "2048": "arcane_blast_sheet_2048.png",
+  "1024": "arcane_blast_sheet_1024.png",
+  "512": "arcane_blast_sheet_512.png"
+ }
+}

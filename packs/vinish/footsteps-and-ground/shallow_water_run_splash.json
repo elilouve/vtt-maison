@@ -1,0 +1,18 @@
+{
+ "id": "shallow_water_run_splash",
+ "title": "Shallow Water Step Splash",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot, side view: a foot stamps into shallow water: a crown of droplets jumps up and out, a ripple spreads on the surface.",
+ "sheets": {
+  "2048": "shallow_water_run_splash_sheet_2048.png",
+  "1024": "shallow_water_run_splash_sheet_1024.png",
+  "512": "shallow_water_run_splash_sheet_512.png"
+ }
+}

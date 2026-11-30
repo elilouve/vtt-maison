@@ -1,0 +1,18 @@
+{
+ "id": "miasma_ground_loop",
+ "title": "Miasma Ground Fog Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: low purple-green fog creeping over the ground with faint glowing specks.",
+ "sheets": {
+  "2048": "miasma_ground_loop_sheet_2048.png",
+  "1024": "miasma_ground_loop_sheet_1024.png",
+  "512": "miasma_ground_loop_sheet_512.png"
+ }
+}

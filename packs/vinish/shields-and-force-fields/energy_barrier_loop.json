@@ -1,0 +1,18 @@
+{
+ "id": "energy_barrier_loop",
+ "title": "Energy Barrier Wall Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a flat sci-fi barrier with scan lines, a hex grid and a bright frame.",
+ "sheets": {
+  "2048": "energy_barrier_loop_sheet_2048.png",
+  "1024": "energy_barrier_loop_sheet_1024.png",
+  "512": "energy_barrier_loop_sheet_512.png"
+ }
+}

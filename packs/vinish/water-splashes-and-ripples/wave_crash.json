@@ -1,0 +1,18 @@
+{
+ "id": "wave_crash",
+ "title": "Wave Crash",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a wave curls over and crashes into white foam and spray.",
+ "sheets": {
+  "2048": "wave_crash_sheet_2048.png",
+  "1024": "wave_crash_sheet_1024.png",
+  "512": "wave_crash_sheet_512.png"
+ }
+}

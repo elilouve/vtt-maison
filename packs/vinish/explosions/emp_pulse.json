@@ -1,0 +1,18 @@
+{
+ "id": "emp_pulse",
+ "title": "EMP Pulse",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: an electric shock ring races outward, crackling with arcs, from a bright central flash.",
+ "sheets": {
+  "2048": "emp_pulse_sheet_2048.png",
+  "1024": "emp_pulse_sheet_1024.png",
+  "512": "emp_pulse_sheet_512.png"
+ }
+}

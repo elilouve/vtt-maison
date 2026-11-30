@@ -1,0 +1,18 @@
+{
+ "id": "ice_spikes_eruption",
+ "title": "Ice Spikes Eruption",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: sharp ice spikes burst up out of the ground one after another, then crumble.",
+ "sheets": {
+  "2048": "ice_spikes_eruption_sheet_2048.png",
+  "1024": "ice_spikes_eruption_sheet_1024.png",
+  "512": "ice_spikes_eruption_sheet_512.png"
+ }
+}

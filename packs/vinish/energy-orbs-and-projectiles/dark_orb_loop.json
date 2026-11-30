@@ -1,0 +1,18 @@
+{
+ "id": "dark_orb_loop",
+ "title": "Dark Orb Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a black-violet orb with a glowing rim and a ring of dark energy turning round it.",
+ "sheets": {
+  "2048": "dark_orb_loop_sheet_2048.png",
+  "1024": "dark_orb_loop_sheet_1024.png",
+  "512": "dark_orb_loop_sheet_512.png"
+ }
+}

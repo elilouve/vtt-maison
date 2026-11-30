@@ -1,0 +1,18 @@
+{
+ "id": "speed_up_loop",
+ "title": "Haste Speed-Up Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: bright chevrons rising past a hasted character with fast wind streaks whipping up around them.",
+ "sheets": {
+  "2048": "speed_up_loop_sheet_2048.png",
+  "1024": "speed_up_loop_sheet_1024.png",
+  "512": "speed_up_loop_sheet_512.png"
+ }
+}

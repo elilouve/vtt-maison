@@ -1,0 +1,18 @@
+{
+ "id": "sweat_drops",
+ "title": "Nervous Sweat Drops",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: three blue cartoon sweat drops pop out from beside a nervous character's head and arc away, one after another.",
+ "sheets": {
+  "2048": "sweat_drops_sheet_2048.png",
+  "1024": "sweat_drops_sheet_1024.png",
+  "512": "sweat_drops_sheet_512.png"
+ }
+}

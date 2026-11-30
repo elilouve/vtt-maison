@@ -1,0 +1,18 @@
+{
+ "id": "burning_status_loop",
+ "title": "Burning Status Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: flames licking up a burning character's body, with embers rising off them.",
+ "sheets": {
+  "2048": "burning_status_loop_sheet_2048.png",
+  "1024": "burning_status_loop_sheet_1024.png",
+  "512": "burning_status_loop_sheet_512.png"
+ }
+}

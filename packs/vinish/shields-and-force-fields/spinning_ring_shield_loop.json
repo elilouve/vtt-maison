@@ -1,0 +1,18 @@
+{
+ "id": "spinning_ring_shield_loop",
+ "title": "Spinning Ring Shield Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: three glowing arc segments spinning round a centre, for personal shields and wards.",
+ "sheets": {
+  "2048": "spinning_ring_shield_loop_sheet_2048.png",
+  "1024": "spinning_ring_shield_loop_sheet_1024.png",
+  "512": "spinning_ring_shield_loop_sheet_512.png"
+ }
+}

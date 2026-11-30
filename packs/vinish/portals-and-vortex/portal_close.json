@@ -1,0 +1,18 @@
+{
+ "id": "portal_close",
+ "title": "Portal Closing",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a portal spins faster, shrinks to a point and pops with a flash.",
+ "sheets": {
+  "2048": "portal_close_sheet_2048.png",
+  "1024": "portal_close_sheet_1024.png",
+  "512": "portal_close_sheet_512.png"
+ }
+}

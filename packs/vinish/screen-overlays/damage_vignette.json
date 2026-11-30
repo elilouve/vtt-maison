@@ -1,0 +1,19 @@
+{
+ "id": "damage_vignette",
+ "title": "Damage Hit Vignette",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "screen_overlay": true,
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot full-screen overlay: the player takes a hit: the screen edges flash blood red and fade back out.",
+ "sheets": {
+  "2048": "damage_vignette_sheet_2048.png",
+  "1024": "damage_vignette_sheet_1024.png",
+  "512": "damage_vignette_sheet_512.png"
+ }
+}

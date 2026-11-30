@@ -1,0 +1,18 @@
+{
+ "id": "thrust_stab",
+ "title": "Thrust Stab Streak",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a straight piercing streak shooting forward with a flash at the tip, for spears and rapiers.",
+ "sheets": {
+  "2048": "thrust_stab_sheet_2048.png",
+  "1024": "thrust_stab_sheet_1024.png",
+  "512": "thrust_stab_sheet_512.png"
+ }
+}

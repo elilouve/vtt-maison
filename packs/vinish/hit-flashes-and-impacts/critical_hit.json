@@ -1,0 +1,18 @@
+{
+ "id": "critical_hit",
+ "title": "Critical Hit Burst",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a big golden flash with a double shock ring, star rays and sparks.",
+ "sheets": {
+  "2048": "critical_hit_sheet_2048.png",
+  "1024": "critical_hit_sheet_1024.png",
+  "512": "critical_hit_sheet_512.png"
+ }
+}

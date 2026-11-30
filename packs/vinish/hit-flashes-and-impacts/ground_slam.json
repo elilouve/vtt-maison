@@ -1,0 +1,18 @@
+{
+ "id": "ground_slam",
+ "title": "Ground Slam Shockwave",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a heavy landing: a flat shock ring racing along the ground, a flash and a dust cloud.",
+ "sheets": {
+  "2048": "ground_slam_sheet_2048.png",
+  "1024": "ground_slam_sheet_1024.png",
+  "512": "ground_slam_sheet_512.png"
+ }
+}

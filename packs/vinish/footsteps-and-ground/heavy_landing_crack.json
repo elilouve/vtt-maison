@@ -1,0 +1,18 @@
+{
+ "id": "heavy_landing_crack",
+ "title": "Heavy Landing Crack",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a heavy hero lands: the ground splits in a star of cracks, a ring of dust blasts out low and chunks of stone jump up.",
+ "sheets": {
+  "2048": "heavy_landing_crack_sheet_2048.png",
+  "1024": "heavy_landing_crack_sheet_1024.png",
+  "512": "heavy_landing_crack_sheet_512.png"
+ }
+}

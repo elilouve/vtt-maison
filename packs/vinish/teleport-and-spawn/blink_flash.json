@@ -1,0 +1,18 @@
+{
+ "id": "blink_flash",
+ "title": "Blink Teleport Pop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a short-range blink: light collapses inward to a point, then pops out in a ring.",
+ "sheets": {
+  "2048": "blink_flash_sheet_2048.png",
+  "1024": "blink_flash_sheet_1024.png",
+  "512": "blink_flash_sheet_512.png"
+ }
+}

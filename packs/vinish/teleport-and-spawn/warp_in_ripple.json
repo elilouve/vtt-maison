@@ -1,0 +1,18 @@
+{
+ "id": "warp_in_ripple",
+ "title": "Warp-In Ripple",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: space ripples in rings round a point, then a bright flash as something warps in.",
+ "sheets": {
+  "2048": "warp_in_ripple_sheet_2048.png",
+  "1024": "warp_in_ripple_sheet_1024.png",
+  "512": "warp_in_ripple_sheet_512.png"
+ }
+}

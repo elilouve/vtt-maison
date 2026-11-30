@@ -1,0 +1,18 @@
+{
+ "id": "feather_burst",
+ "title": "Feather Burst",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a puff of white feathers bursts out and drifts slowly down, rocking side to side, for angelic exits, pillow hits and bird hits.",
+ "sheets": {
+  "2048": "feather_burst_sheet_2048.png",
+  "1024": "feather_burst_sheet_1024.png",
+  "512": "feather_burst_sheet_512.png"
+ }
+}

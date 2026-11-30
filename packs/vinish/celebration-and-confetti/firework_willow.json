@@ -1,0 +1,18 @@
+{
+ "id": "firework_willow",
+ "title": "Firework: Golden Willow",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a golden willow firework: a soft burst of gold stars whose long glittering trails droop and hang like willow branches.",
+ "sheets": {
+  "2048": "firework_willow_sheet_2048.png",
+  "1024": "firework_willow_sheet_1024.png",
+  "512": "firework_willow_sheet_512.png"
+ }
+}

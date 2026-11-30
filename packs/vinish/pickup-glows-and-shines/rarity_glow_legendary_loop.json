@@ -1,0 +1,18 @@
+{
+ "id": "rarity_glow_legendary_loop",
+ "title": "Legendary Item Glow Loop (Orange)",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a rich orange-gold glow with many turning rays, a bright ground ring and plenty of sparkles, to mark a legendary item.",
+ "sheets": {
+  "2048": "rarity_glow_legendary_loop_sheet_2048.png",
+  "1024": "rarity_glow_legendary_loop_sheet_1024.png",
+  "512": "rarity_glow_legendary_loop_sheet_512.png"
+ }
+}

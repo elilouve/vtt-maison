@@ -1,0 +1,19 @@
+{
+ "id": "poison_vignette_loop",
+ "title": "Poisoned Vignette Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "screen_overlay": true,
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless full-screen overlay: a sickly green haze swirls and wobbles round the screen edges while the player is poisoned.",
+ "sheets": {
+  "2048": "poison_vignette_loop_sheet_2048.png",
+  "1024": "poison_vignette_loop_sheet_1024.png",
+  "512": "poison_vignette_loop_sheet_512.png"
+ }
+}

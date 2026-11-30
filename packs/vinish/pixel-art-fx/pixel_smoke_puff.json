@@ -1,0 +1,18 @@
+{
+ "id": "pixel_smoke_puff",
+ "title": "Pixel Smoke Puff",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot, 32 x 32 pixel art: a cluster of round grey smoke pixels puffs out, drifts up and dithers away.",
+ "sheets": {
+  "2048": "pixel_smoke_puff_sheet_2048.png",
+  "1024": "pixel_smoke_puff_sheet_1024.png",
+  "512": "pixel_smoke_puff_sheet_512.png"
+ }
+}

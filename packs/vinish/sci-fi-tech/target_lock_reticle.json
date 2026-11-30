@@ -1,0 +1,18 @@
+{
+ "id": "target_lock_reticle",
+ "title": "Target Lock Reticle",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a targeting reticle zooms in from wide, the four corner brackets snap tight round the target, it turns red and pulses: locked.",
+ "sheets": {
+  "2048": "target_lock_reticle_sheet_2048.png",
+  "1024": "target_lock_reticle_sheet_1024.png",
+  "512": "target_lock_reticle_sheet_512.png"
+ }
+}

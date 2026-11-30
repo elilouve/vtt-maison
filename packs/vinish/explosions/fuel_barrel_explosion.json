@@ -1,0 +1,18 @@
+{
+ "id": "fuel_barrel_explosion",
+ "title": "Fuel Barrel Explosion",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a fuel barrel goes up in a tall column of fire, throws burning debris and leaves black smoke.",
+ "sheets": {
+  "2048": "fuel_barrel_explosion_sheet_2048.png",
+  "1024": "fuel_barrel_explosion_sheet_1024.png",
+  "512": "fuel_barrel_explosion_sheet_512.png"
+ }
+}

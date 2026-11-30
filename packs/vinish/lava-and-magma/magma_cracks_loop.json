@@ -1,0 +1,18 @@
+{
+ "id": "magma_cracks_loop",
+ "title": "Glowing Magma Cracks Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop, seen from above: a patch of dark volcanic ground split by glowing cracks whose heat pulses and travels.",
+ "sheets": {
+  "2048": "magma_cracks_loop_sheet_2048.png",
+  "1024": "magma_cracks_loop_sheet_1024.png",
+  "512": "magma_cracks_loop_sheet_512.png"
+ }
+}

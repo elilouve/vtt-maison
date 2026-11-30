@@ -1,0 +1,18 @@
+{
+ "id": "lava_eruption",
+ "title": "Lava Eruption",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a vent blows: a fiery blast, glowing blobs of lava thrown high that arc down and cool, under a plume of dark ash.",
+ "sheets": {
+  "2048": "lava_eruption_sheet_2048.png",
+  "1024": "lava_eruption_sheet_1024.png",
+  "512": "lava_eruption_sheet_512.png"
+ }
+}

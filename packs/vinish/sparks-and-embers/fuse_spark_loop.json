@@ -1,0 +1,18 @@
+{
+ "id": "fuse_spark_loop",
+ "title": "Burning Fuse Sparks Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a small, crackling spray of sparks, like a lit fuse or a sparkler tip.",
+ "sheets": {
+  "2048": "fuse_spark_loop_sheet_2048.png",
+  "1024": "fuse_spark_loop_sheet_1024.png",
+  "512": "fuse_spark_loop_sheet_512.png"
+ }
+}

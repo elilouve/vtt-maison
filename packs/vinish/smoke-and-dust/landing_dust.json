@@ -1,0 +1,18 @@
+{
+ "id": "landing_dust",
+ "title": "Landing Dust Puffs",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: two small dust puffs kicked out sideways, for landings and dashes.",
+ "sheets": {
+  "2048": "landing_dust_sheet_2048.png",
+  "1024": "landing_dust_sheet_1024.png",
+  "512": "landing_dust_sheet_512.png"
+ }
+}

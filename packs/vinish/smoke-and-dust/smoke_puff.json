@@ -1,0 +1,18 @@
+{
+ "id": "smoke_puff",
+ "title": "Smoke Puff",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot puff that billows, rises a little and dissolves.",
+ "sheets": {
+  "2048": "smoke_puff_sheet_2048.png",
+  "1024": "smoke_puff_sheet_1024.png",
+  "512": "smoke_puff_sheet_512.png"
+ }
+}

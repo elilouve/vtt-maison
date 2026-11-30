@@ -1,0 +1,18 @@
+{
+ "id": "frozen_status_loop",
+ "title": "Frozen Status Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a frosty shell around a frozen character: ice spikes on the outline, cold mist sinking and glints coming and going.",
+ "sheets": {
+  "2048": "frozen_status_loop_sheet_2048.png",
+  "1024": "frozen_status_loop_sheet_1024.png",
+  "512": "frozen_status_loop_sheet_512.png"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "punch_impact",
+ "title": "Punch Impact",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a white flash, a tight shock ring and speed lines bursting out.",
+ "sheets": {
+  "2048": "punch_impact_sheet_2048.png",
+  "1024": "punch_impact_sheet_1024.png",
+  "512": "punch_impact_sheet_512.png"
+ }
+}

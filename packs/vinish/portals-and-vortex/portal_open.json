@@ -1,0 +1,18 @@
+{
+ "id": "portal_open",
+ "title": "Portal Opening",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a glowing slit tears open in the air and widens into a swirling oval portal.",
+ "sheets": {
+  "2048": "portal_open_sheet_2048.png",
+  "1024": "portal_open_sheet_1024.png",
+  "512": "portal_open_sheet_512.png"
+ }
+}

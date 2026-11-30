@@ -1,0 +1,18 @@
+{
+ "id": "glitch_teleport",
+ "title": "Glitch Teleport",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a figure-sized block of light tears into sliding RGB bands, flickers and snaps away to nothing, for digital and sci-fi teleports.",
+ "sheets": {
+  "2048": "glitch_teleport_sheet_2048.png",
+  "1024": "glitch_teleport_sheet_1024.png",
+  "512": "glitch_teleport_sheet_512.png"
+ }
+}

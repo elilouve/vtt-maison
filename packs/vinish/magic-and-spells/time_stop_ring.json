@@ -1,0 +1,18 @@
+{
+ "id": "time_stop_ring",
+ "title": "Time Stop Clock Ring",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "additive",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot: a glowing clock face appears with twelve ticks, its hand sweeps a full turn and the ring ripples away, for slow-motion and time spells.",
+ "sheets": {
+  "2048": "time_stop_ring_sheet_2048.png",
+  "1024": "time_stop_ring_sheet_1024.png",
+  "512": "time_stop_ring_sheet_512.png"
+ }
+}

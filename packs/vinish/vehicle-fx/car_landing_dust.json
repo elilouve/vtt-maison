@@ -1,0 +1,18 @@
+{
+ "id": "car_landing_dust",
+ "title": "Car Landing Dust",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": false,
+ "blending": "normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "One-shot, side view: a car lands after a jump: two bursts of dust blow out sideways from the wheels and settle.",
+ "sheets": {
+  "2048": "car_landing_dust_sheet_2048.png",
+  "1024": "car_landing_dust_sheet_1024.png",
+  "512": "car_landing_dust_sheet_512.png"
+ }
+}

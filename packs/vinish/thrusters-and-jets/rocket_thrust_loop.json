@@ -1,0 +1,18 @@
+{
+ "id": "rocket_thrust_loop",
+ "title": "Rocket Thrust Loop",
+ "columns": 8,
+ "rows": 8,
+ "frames": 64,
+ "fps": 30,
+ "loop": true,
+ "blending": "additive or normal",
+ "alpha": "straight (colour bled under transparent pixels)",
+ "order": "row-major from the top-left cell",
+ "note": "Seamless loop: a rocket engine firing straight down: a bright white-orange flame with shock diamonds and a hot nozzle glow.",
+ "sheets": {
+  "2048": "rocket_thrust_loop_sheet_2048.png",
+  "1024": "rocket_thrust_loop_sheet_1024.png",
+  "512": "rocket_thrust_loop_sheet_512.png"
+ }
+}
